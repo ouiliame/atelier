@@ -4,6 +4,8 @@
 
 ![The Atelier dining area at dusk](Atelier/Previews/Dining-dusk.jpg)
 
+[Browse the 45 models](https://ouiliame.github.io/atelier/example/) in your browser. Drag to turn a model, pinch to zoom and choose **Download GLB** to take it into your own scene.
+
 ## Choose a starting point
 
 | To work with | Open |
