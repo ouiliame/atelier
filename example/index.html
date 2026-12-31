@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model library · The Atelier SF</title>
+<style>
+@font-face{font-family:Redaction;src:url(../redaction.woff2)}
+*{box-sizing:border-box}
+body{margin:0;display:flex;flex-direction:column;min-height:100vh;height:100dvh;background:#f5eee2;color:#381422;--pad:clamp(18px,4vw,66px);font:16px system-ui,sans-serif}
+header,footer{display:flex;align-items:center;gap:18px;justify-content:space-between;flex-wrap:wrap;padding:22px var(--pad)}
+header{border-bottom:1px solid #46192244}
+header a,footer>span,a{color:inherit;text-underline-offset:4px}
+h1,select{font:clamp(26px,3vw,42px) Redaction,Georgia,serif;margin:0;letter-spacing:-.04em}
+h1 span{font:12px system-ui,sans-serif;margin-left:1.3em;letter-spacing:.1em;text-transform:uppercase}
+section{position:relative;flex:auto;min-height:240px}
+canvas{display:block;position:absolute;inset:0;width:100%;height:100%;cursor:grab}
+canvas:active{cursor:grabbing}
+output,#hint{position:absolute;left:var(--pad);font-size:13px;pointer-events:none}
+output{top:18px}
+#hint{bottom:14px;opacity:.8}
+footer{border-top:1px solid #46192244}
+select{color:inherit;border:0;max-width:100%;background:transparent;padding-right:1em;cursor:pointer}
+#size{font-size:14px;font-variant-numeric:tabular-nums;margin-top:2px}
+#download{background:#381422;color:#f5eee2;text-decoration:none;padding:14px 21px}
+#download:hover{background:#621732}
+#download[aria-disabled=true]{opacity:.4;pointer-events:none}
+small{padding:0 var(--pad) 18px;font-size:12px}
+@media(max-width:640px){header,footer{gap:12px;padding-block:16px}header a{font-size:13px}h1 span{display:block;margin:3px 0 0}footer>div{width:100%}#download{text-align:center;width:100%}}
+</style>
+<header><h1>The Atelier <span>Model library</span></h1><a href="../">Virtual tour ↗</a></header>
+<section>
+ <canvas aria-label="3D model"></canvas>
+ <output id="status" aria-live="polite"></output>
+ <div id="hint">Drag to orbit · Pinch or scroll to zoom</div>
+</section>
+<footer>
+ <div><select id="model" aria-label="Model"></select><div id="size"></div></div>
+ <a id="download" aria-disabled="true" download>Download GLB ↓</a>
+</footer>
+<small>Original models © 2026 William Chen · <a href="../LICENSE.md">Credits and licenses</a></small>
+<script type="module" src="example.js"></script>
+</html>
