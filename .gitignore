@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+.venv/
+.env*
+__pycache__/
+*.blend[0-9]*
+work/
+dist/
+/Atelier/Explore.html
+/Atelier/Atelier-Animated.glb

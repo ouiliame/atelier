@@ -1,0 +1,8 @@
+bpy==5.2.5
+numpy==2.6.0
+opencv-python-headless==5.1.0.95
+# Daylight probes (irradiance.py)
+scipy==1.18.1
+embreex==4.4.0.post1
+# Optional face chart compilation (headpack.py)
+Pillow==13.0.0

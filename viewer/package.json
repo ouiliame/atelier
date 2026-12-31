@@ -1,0 +1,27 @@
+{
+  "name": "atelier-viewer",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node build.mjs && node web-build.mjs && node example/build.mjs",
+    "start": "node serve.mjs",
+    "test": "node verify-kit.mjs",
+    "offline": "node build.mjs",
+    "example": "node example/build.mjs",
+    "test:browser": "node check-web.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "esbuild": "^0.28.2",
+    "sharp": "0.35.6",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.15"
+  }
+}

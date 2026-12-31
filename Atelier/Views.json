@@ -1,0 +1,152 @@
+[
+  {
+    "name": "The salon",
+    "pos": [
+      27.571,
+      5.874,
+      1.418
+    ],
+    "target": [
+      30.721,
+      2.488,
+      1.405
+    ],
+    "lens": 19,
+    "file": "Previews/Salon.jpg"
+  },
+  {
+    "name": "Tea lounge",
+    "pos": [
+      42.42,
+      13.75,
+      1.405
+    ],
+    "target": [
+      46.067,
+      17.942,
+      1.53
+    ],
+    "lens": 20,
+    "file": "Previews/Tea.jpg"
+  },
+  {
+    "name": "Studio",
+    "pos": [
+      19.02,
+      8.31,
+      1.555
+    ],
+    "target": [
+      4.5,
+      12.07,
+      1.574
+    ],
+    "lens": 25,
+    "file": "Previews/Studio.jpg"
+  },
+  {
+    "name": "Kitchen",
+    "pos": [
+      19.14,
+      7.622,
+      1.68
+    ],
+    "target": [
+      24.481,
+      11.969,
+      1.56
+    ],
+    "lens": 21,
+    "file": "Previews/Kitchen.jpg"
+  },
+  {
+    "name": "Commons",
+    "pos": [
+      29.031,
+      3.355,
+      1.54
+    ],
+    "target": [
+      21.05,
+      8.097,
+      1.585
+    ],
+    "lens": 21,
+    "file": "Previews/Commons.jpg"
+  },
+  {
+    "name": "Workshop",
+    "pos": [
+      18.45,
+      16.5,
+      1.326
+    ],
+    "target": [
+      21.13,
+      17.637,
+      1.168
+    ],
+    "lens": 23,
+    "file": "Previews/Workshop.jpg"
+  },
+  {
+    "name": "Dining room",
+    "pos": [
+      22.381,
+      7.486,
+      1.588
+    ],
+    "target": [
+      26.64,
+      2.101,
+      1.68
+    ],
+    "lens": 21,
+    "file": "Previews/Dining.jpg"
+  },
+  {
+    "name": "At the window",
+    "pos": [
+      1.041,
+      12.383,
+      1.422
+    ],
+    "target": [
+      12.93,
+      10.63,
+      1.493
+    ],
+    "lens": 24,
+    "file": "Previews/West.jpg"
+  },
+  {
+    "name": "Lounge seating",
+    "pos": [
+      32.824,
+      4.615,
+      1.24
+    ],
+    "target": [
+      28.52,
+      2.887,
+      1.008
+    ],
+    "lens": 24,
+    "file": "Previews/Sofa.jpg"
+  },
+  {
+    "name": "East hall",
+    "pos": [
+      39.01,
+      11.99,
+      1.59
+    ],
+    "target": [
+      43.23,
+      17.72,
+      1.65
+    ],
+    "lens": 23,
+    "file": "Previews/Events.jpg"
+  }
+]

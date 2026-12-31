@@ -1,0 +1,452 @@
+{
+  "arched-window": {
+    "file": "Modules/arched-window.glb",
+    "source": "Arched bay 01",
+    "dimensions_xyz_m": [
+      1.526,
+      5.44,
+      0.5725
+    ],
+    "triangles": 4981
+  },
+  "factory-window": {
+    "file": "Modules/factory-window.glb",
+    "source": "Arched bay 01.003",
+    "dimensions_xyz_m": [
+      1.76,
+      5.44,
+      0.468
+    ],
+    "triangles": 4621
+  },
+  "projector": {
+    "file": "Modules/projector.glb",
+    "source": "AV \u2022 projector",
+    "dimensions_xyz_m": [
+      0.4391,
+      1.635,
+      0.383
+    ],
+    "triangles": 720
+  },
+  "workstation": {
+    "file": "Modules/workstation.glb",
+    "source": "Bench 01",
+    "dimensions_xyz_m": [
+      3.45,
+      0.993,
+      2.548
+    ],
+    "triangles": 29904
+  },
+  "workstation-equipped": {
+    "file": "Modules/workstation-equipped.glb",
+    "source": "Bench 04",
+    "dimensions_xyz_m": [
+      3.45,
+      1.252,
+      2.592
+    ],
+    "triangles": 35336
+  },
+  "workstation-risers": {
+    "file": "Modules/workstation-risers.glb",
+    "source": "Bench 06",
+    "dimensions_xyz_m": [
+      3.45,
+      1.449,
+      2.548
+    ],
+    "triangles": 34120
+  },
+  "cocktail-linen": {
+    "file": "Modules/cocktail-linen.glb",
+    "source": "Cocktail table",
+    "dimensions_xyz_m": [
+      0.9169,
+      1.099,
+      0.9169
+    ],
+    "triangles": 4860
+  },
+  "cocktail-velvet": {
+    "file": "Modules/cocktail-velvet.glb",
+    "source": "Cocktail table.001",
+    "dimensions_xyz_m": [
+      0.9169,
+      1.3689,
+      0.9169
+    ],
+    "triangles": 6264
+  },
+  "column": {
+    "file": "Modules/column.glb",
+    "source": "Concrete column",
+    "dimensions_xyz_m": [
+      0.751,
+      5.44,
+      0.766
+    ],
+    "triangles": 1288
+  },
+  "dragon-tree": {
+    "file": "Modules/dragon-tree.glb",
+    "source": "Dragon tree",
+    "dimensions_xyz_m": [
+      0.9912,
+      3.8183,
+      1.0619
+    ],
+    "triangles": 9516
+  },
+  "garland": {
+    "file": "Modules/garland.glb",
+    "source": "Dried vine",
+    "dimensions_xyz_m": [
+      0.8042,
+      1.7952,
+      0.8043
+    ],
+    "triangles": 6620
+  },
+  "extinguisher": {
+    "file": "Modules/extinguisher.glb",
+    "source": "Extinguisher",
+    "dimensions_xyz_m": [
+      0.2969,
+      0.551,
+      0.1835
+    ],
+    "triangles": 820
+  },
+  "ficus": {
+    "file": "Modules/ficus.glb",
+    "source": "Ficus",
+    "dimensions_xyz_m": [
+      0.9899,
+      2.3706,
+      1.1851
+    ],
+    "triangles": 6664
+  },
+  "floor-lamp": {
+    "file": "Modules/floor-lamp.glb",
+    "source": "Floor light",
+    "dimensions_xyz_m": [
+      0.362,
+      1.709,
+      0.362
+    ],
+    "triangles": 804
+  },
+  "high-bay": {
+    "file": "Modules/high-bay.glb",
+    "source": "High bay",
+    "dimensions_xyz_m": [
+      0.434,
+      1.48,
+      0.434
+    ],
+    "triangles": 436
+  },
+  "meeting-table": {
+    "file": "Modules/meeting-table.glb",
+    "source": "Huddle table",
+    "dimensions_xyz_m": [
+      1.52,
+      0.993,
+      1.297
+    ],
+    "triangles": 5524
+  },
+  "taps": {
+    "file": "Modules/taps.glb",
+    "source": "Kegerator",
+    "dimensions_xyz_m": [
+      0.684,
+      1.3405,
+      0.692
+    ],
+    "triangles": 3372
+  },
+  "kitchen": {
+    "file": "Modules/kitchen.glb",
+    "source": "Kitchen",
+    "dimensions_xyz_m": [
+      4.3375,
+      2.43,
+      5.499
+    ],
+    "triangles": 61106
+  },
+  "marquee": {
+    "file": "Modules/marquee.glb",
+    "source": "Marquee",
+    "dimensions_xyz_m": [
+      1.0427,
+      2.861,
+      1.3221
+    ],
+    "triangles": 8264
+  },
+  "palm": {
+    "file": "Modules/palm.glb",
+    "source": "Parlour palm",
+    "dimensions_xyz_m": [
+      1.1699,
+      2.0816,
+      1.2692
+    ],
+    "triangles": 10256
+  },
+  "maker-station": {
+    "file": "Modules/maker-station.glb",
+    "source": "Print workshop",
+    "dimensions_xyz_m": [
+      3.2715,
+      1.5384,
+      0.904
+    ],
+    "triangles": 14464
+  },
+  "projector-screen": {
+    "file": "Modules/projector-screen.glb",
+    "source": "Projection screen",
+    "dimensions_xyz_m": [
+      0.146,
+      4.2055,
+      3.912
+    ],
+    "triangles": 332
+  },
+  "salon": {
+    "file": "Modules/salon.glb",
+    "source": "Salon",
+    "dimensions_xyz_m": [
+      11.4296,
+      2.061,
+      5.1927
+    ],
+    "triangles": 95252
+  },
+  "tea-silks": {
+    "file": "Modules/tea-silks.glb",
+    "source": "Silks",
+    "dimensions_xyz_m": [
+      11.4411,
+      1.6054,
+      9.8702
+    ],
+    "triangles": 16642
+  },
+  "solo-bench": {
+    "file": "Modules/solo-bench.glb",
+    "source": "Solo bench",
+    "dimensions_xyz_m": [
+      2.34,
+      0.993,
+      1.377
+    ],
+    "triangles": 10108
+  },
+  "tea-lounge": {
+    "file": "Modules/tea-lounge.glb",
+    "source": "Tea lounge",
+    "dimensions_xyz_m": [
+      5.6951,
+      1.6913,
+      4.8918
+    ],
+    "triangles": 52520
+  },
+  "event-desk": {
+    "file": "Modules/event-desk.glb",
+    "source": "Welcome desk",
+    "dimensions_xyz_m": [
+      1.89,
+      1.1358,
+      0.682
+    ],
+    "triangles": 2096
+  },
+  "woven-pendant": {
+    "file": "Modules/woven-pendant.glb",
+    "source": "Woven pendant",
+    "dimensions_xyz_m": [
+      0.9789,
+      2.65,
+      0.9793
+    ],
+    "triangles": 25896
+  },
+  "bar-stool": {
+    "file": "Modules/bar-stool.glb",
+    "source": "Bar stool",
+    "dimensions_xyz_m": [
+      0.524,
+      0.8574,
+      0.5479
+    ],
+    "triangles": 2206
+  },
+  "beanbag": {
+    "file": "Modules/beanbag.glb",
+    "source": "Bean lounge 1",
+    "dimensions_xyz_m": [
+      1.036,
+      0.7792,
+      1.0838
+    ],
+    "triangles": 6942
+  },
+  "refectory-table": {
+    "file": "Modules/refectory-table.glb",
+    "source": "Butcher block table \u00b7 paired",
+    "dimensions_xyz_m": [
+      1.84,
+      1.3454,
+      3.7963
+    ],
+    "triangles": 9740
+  },
+  "sofa": {
+    "file": "Modules/sofa.glb",
+    "source": "Charcoal two-seater",
+    "dimensions_xyz_m": [
+      1.7132,
+      0.9258,
+      0.9835
+    ],
+    "triangles": 17848
+  },
+  "chesterfield": {
+    "file": "Modules/chesterfield.glb",
+    "source": "Chesterfield \u00b7 garnet",
+    "dimensions_xyz_m": [
+      2.161,
+      0.8522,
+      0.9059
+    ],
+    "triangles": 27724
+  },
+  "island": {
+    "file": "Modules/island.glb",
+    "source": "Coffee island",
+    "dimensions_xyz_m": [
+      1.5599,
+      1.6634,
+      3.29
+    ],
+    "triangles": 14134
+  },
+  "round-cushion": {
+    "file": "Modules/round-cushion.glb",
+    "source": "Gathered round 1",
+    "dimensions_xyz_m": [
+      0.3799,
+      0.1017,
+      0.3782
+    ],
+    "triangles": 1100
+  },
+  "club-chair": {
+    "file": "Modules/club-chair.glb",
+    "source": "Leather club chair 1",
+    "dimensions_xyz_m": [
+      0.7835,
+      0.8888,
+      0.7626
+    ],
+    "triangles": 3712
+  },
+  "sling-chair": {
+    "file": "Modules/sling-chair.glb",
+    "source": "Ochre sling 1",
+    "dimensions_xyz_m": [
+      0.808,
+      0.7996,
+      0.8381
+    ],
+    "triangles": 8476
+  },
+  "quilted-cushion": {
+    "file": "Modules/quilted-cushion.glb",
+    "source": "Quilted floor pad 1",
+    "dimensions_xyz_m": [
+      0.5732,
+      0.1284,
+      0.5612
+    ],
+    "triangles": 1408
+  },
+  "barrel-chair": {
+    "file": "Modules/barrel-chair.glb",
+    "source": "Rose dining chair 1",
+    "dimensions_xyz_m": [
+      0.5559,
+      0.8192,
+      0.5309
+    ],
+    "triangles": 1476
+  },
+  "salon-table": {
+    "file": "Modules/salon-table.glb",
+    "source": "Smoked oak low table",
+    "dimensions_xyz_m": [
+      1.108,
+      0.4035,
+      1.119
+    ],
+    "triangles": 752
+  },
+  "tea-service": {
+    "file": "Modules/tea-service.glb",
+    "source": "Stoneware service",
+    "dimensions_xyz_m": [
+      0.3999,
+      0.2285,
+      0.298
+    ],
+    "triangles": 2568
+  },
+  "office-chair": {
+    "file": "Modules/office-chair.glb",
+    "source": "Swivel 01",
+    "dimensions_xyz_m": [
+      0.717,
+      0.993,
+      0.7251
+    ],
+    "triangles": 4584
+  },
+  "tea-table": {
+    "file": "Modules/tea-table.glb",
+    "source": "Tea table",
+    "dimensions_xyz_m": [
+      1.427,
+      0.552,
+      1.28
+    ],
+    "triangles": 4384
+  },
+  "coffee-brewer": {
+    "file": "Modules/coffee-brewer.glb",
+    "source": "Thermal brewer",
+    "dimensions_xyz_m": [
+      0.5538,
+      0.553,
+      0.3225
+    ],
+    "triangles": 3320
+  },
+  "banquet-table": {
+    "file": "Modules/banquet-table.glb",
+    "source": "Walnut banquet",
+    "dimensions_xyz_m": [
+      1.907,
+      1.3338,
+      4.1126
+    ],
+    "triangles": 17088
+  }
+}

@@ -1,0 +1,780 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="-2 -3.6 53 26.6" width="2120" height="1064">
+<title>The Atelier SF • reconstruction plan</title>
+<rect x="-2" y="-3.6" width="53" height="26.6" fill="#f7f5ef"/>
+<g fill="#202728" font-family="Helvetica,Arial,sans-serif"><text x="0" y="-1.39" font-size="1.12" font-family="Georgia,serif">The Atelier</text><text x="48.98" y="-1.47" text-anchor="end" font-size=".365" letter-spacing=".057">SUITE 700   /   SAN FRANCISCO</text>
+<text x="0" y="22.15" font-size=".372">Approximate furniture plan  ·  Service rooms are schematic.</text>
+<text x="49" y="22.15" font-size=".37" text-anchor="end">5 m</text>
+<path stroke="#202728" stroke-width=".08" d="M42.9 21.84v.36m0-.18h5m0-.18v.36"/></g>
+<g transform="translate(0 20.45) scale(1 -1)" stroke-linejoin="round" stroke-width=".016" stroke="#3d4244">
+<g id="01_Floors" inkscape:groupmode="layer" inkscape:label="01 Floors">
+<path d="M0.000,0.000 L49.000,0.000 L49.000,13.730 L0.000,13.730Z" fill="#fdfbf5"><title>Tongue and groove</title></path>
+<path d="M0.000,13.730 L21.550,13.730 L21.550,20.450 L0.000,20.450Z" fill="#fdfbf5"><title>Tongue and groove.001</title></path>
+<path d="M27.100,13.730 L49.000,13.730 L49.000,20.450 L27.100,20.450Z" fill="#fdfbf5"><title>Tongue and groove.002</title></path>
+<path d="M0.000,4.770 L19.120,4.770 L19.120,20.450 L0.000,20.450Z" fill="#e9e5da"><title>Loop pile • binding</title></path>
+<path d="M34.100,11.140 L42.830,11.140 L42.830,20.450 L34.100,20.450Z" fill="#e9e5da"><title>Loop pile • binding.001</title></path>
+<path d="M0.000,0.000 L8.700,0.000 L8.700,3.140 L0.000,3.140Z" fill="#e9e5da"><title>Loop pile • binding.002</title></path>
+<path d="M33.770,0.000 L36.490,0.000 L36.490,7.270 L33.770,7.270Z" fill="#e9e5da"><title>Loop pile • binding.003</title></path>
+<path d="M46.220,4.760 L49.000,4.760 L49.000,9.390 L46.220,9.390Z" fill="#e9e5da"><title>Loop pile • binding.004</title></path>
+</g>
+<g id="02_Facade" inkscape:groupmode="layer" inkscape:label="02 Facade">
+<path d="M-0.320,18.177 L-0.000,18.177 L-0.000,19.503 L-0.320,19.503Z" fill="#bfd1d0"><title>Brick apron</title></path>
+<path d="M-0.320,16.337 L-0.000,16.337 L-0.000,17.663 L-0.320,17.663Z" fill="#bfd1d0"><title>Brick apron.001</title></path>
+<path d="M-0.320,14.507 L-0.000,14.507 L-0.000,15.833 L-0.320,15.833Z" fill="#bfd1d0"><title>Brick apron.002</title></path>
+<path d="M-0.320,11.637 L-0.000,11.637 L-0.000,12.963 L-0.320,12.963Z" fill="#bfd1d0"><title>Brick apron.003</title></path>
+<path d="M-0.320,9.787 L-0.000,9.787 L-0.000,11.113 L-0.320,11.113Z" fill="#bfd1d0"><title>Brick apron.004</title></path>
+<path d="M-0.320,7.947 L-0.000,7.947 L-0.000,9.273 L-0.320,9.273Z" fill="#bfd1d0"><title>Brick apron.005</title></path>
+<path d="M-0.320,5.297 L-0.000,5.297 L-0.000,6.623 L-0.320,6.623Z" fill="#bfd1d0"><title>Brick apron.006</title></path>
+<path d="M-0.000,3.477 L-0.000,4.803 L-0.320,4.803 L-0.320,3.477Z" fill="#bfd1d0"><title>Brick apron.007</title></path>
+<path d="M-0.320,1.657 L-0.000,1.657 L-0.000,2.983 L-0.320,2.983Z" fill="#bfd1d0"><title>Brick apron.008</title></path>
+<path d="M20.101,-0.320 L21.579,-0.320 L21.579,0.000 L20.101,0.000Z" fill="#bfd1d0"><title>Brick apron.009</title></path>
+<path d="M23.911,-0.320 L25.389,-0.320 L25.389,0.000 L23.911,0.000Z" fill="#bfd1d0"><title>Brick apron.010</title></path>
+<path d="M29.471,-0.320 L30.948,-0.320 L30.948,0.000 L29.471,0.000Z" fill="#bfd1d0"><title>Brick apron.011</title></path>
+<path d="M34.882,-0.320 L36.358,-0.320 L36.358,0.000 L34.882,0.000Z" fill="#bfd1d0"><title>Brick apron.012</title></path>
+<path d="M49.000,0.767 L49.320,0.767 L49.320,2.093 L49.000,2.093Z" fill="#bfd1d0"><title>Brick apron.013</title></path>
+<path d="M49.000,2.677 L49.320,2.677 L49.320,4.003 L49.000,4.003Z" fill="#bfd1d0"><title>Brick apron.014</title></path>
+<path d="M49.000,4.557 L49.320,4.557 L49.320,5.883 L49.000,5.883Z" fill="#bfd1d0"><title>Brick apron.015</title></path>
+<path d="M49.000,7.337 L49.320,7.337 L49.320,8.663 L49.000,8.663Z" fill="#bfd1d0"><title>Brick apron.016</title></path>
+<path d="M49.000,9.287 L49.320,9.287 L49.320,10.613 L49.000,10.613Z" fill="#bfd1d0"><title>Brick apron.017</title></path>
+<path d="M49.000,11.197 L49.320,11.197 L49.320,12.523 L49.000,12.523Z" fill="#bfd1d0"><title>Brick apron.018</title></path>
+<path d="M49.000,13.827 L49.320,13.827 L49.320,15.153 L49.000,15.153Z" fill="#bfd1d0"><title>Brick apron.019</title></path>
+<path d="M49.000,15.737 L49.320,15.737 L49.320,17.063 L49.000,17.063Z" fill="#bfd1d0"><title>Brick apron.020</title></path>
+<path d="M49.000,17.707 L49.320,17.707 L49.320,19.033 L49.000,19.033Z" fill="#bfd1d0"><title>Brick apron.021</title></path>
+<path d="M21.550,14.580 L21.870,14.580 L21.870,16.140 L21.550,16.140Z" fill="#bfd1d0"><title>Brick apron.022</title></path>
+<path d="M21.550,16.460 L21.870,16.460 L21.870,18.020 L21.550,18.020Z" fill="#bfd1d0"><title>Brick apron.023</title></path>
+<path d="M21.550,18.330 L21.870,18.330 L21.870,19.890 L21.550,19.890Z" fill="#bfd1d0"><title>Brick apron.024</title></path>
+<path d="M24.347,13.730 L26.394,13.730 L26.394,14.050 L24.347,14.050Z" fill="#bfd1d0"><title>Brick apron.025</title></path>
+<path d="M21.886,13.730 L23.934,13.730 L23.934,14.050 L21.886,14.050Z" fill="#bfd1d0"><title>Brick apron.026</title></path>
+</g>
+<g id="03_Structure" inkscape:groupmode="layer" inkscape:label="03 Structure">
+<path d="M4.825,6.701 L5.415,6.701 L5.415,7.299 L4.825,7.299Z" fill="#33413d"><title>Shoe</title></path>
+<path d="M4.825,13.230 L5.415,13.230 L5.415,13.830 L4.825,13.830Z" fill="#33413d"><title>Shoe.001</title></path>
+<path d="M10.355,6.701 L10.945,6.701 L10.945,7.299 L10.355,7.299Z" fill="#33413d"><title>Shoe.002</title></path>
+<path d="M10.355,13.230 L10.945,13.230 L10.945,13.830 L10.355,13.830Z" fill="#33413d"><title>Shoe.003</title></path>
+<path d="M15.905,6.701 L16.495,6.701 L16.495,7.299 L15.905,7.299Z" fill="#33413d"><title>Shoe.004</title></path>
+<path d="M15.905,13.230 L16.495,13.230 L16.495,13.830 L15.905,13.830Z" fill="#33413d"><title>Shoe.005</title></path>
+<path d="M21.335,6.701 L21.925,6.701 L21.925,7.299 L21.335,7.299Z" fill="#33413d"><title>Shoe.006</title></path>
+<path d="M26.925,6.701 L27.515,6.701 L27.515,7.299 L26.925,7.299Z" fill="#33413d"><title>Shoe.007</title></path>
+<path d="M32.565,6.701 L33.155,6.701 L33.155,7.299 L32.565,7.299Z" fill="#33413d"><title>Shoe.008</title></path>
+<path d="M32.565,13.230 L33.155,13.230 L33.155,13.830 L32.565,13.830Z" fill="#33413d"><title>Shoe.009</title></path>
+<path d="M38.055,6.701 L38.645,6.701 L38.645,7.299 L38.055,7.299Z" fill="#33413d"><title>Shoe.010</title></path>
+<path d="M38.055,13.230 L38.645,13.230 L38.645,13.830 L38.055,13.830Z" fill="#33413d"><title>Shoe.011</title></path>
+<path d="M43.565,6.701 L44.155,6.701 L44.155,7.299 L43.565,7.299Z" fill="#33413d"><title>Shoe.012</title></path>
+<path d="M43.565,13.230 L44.155,13.230 L44.155,13.830 L43.565,13.830Z" fill="#33413d"><title>Shoe.013</title></path>
+<path d="M4.841,20.143 L5.398,20.143 L5.398,20.371 L4.841,20.371Z" fill="#33413d"><title>Lower boot</title></path>
+<path d="M10.372,20.143 L10.928,20.143 L10.928,20.371 L10.372,20.371Z" fill="#33413d"><title>Lower boot.001</title></path>
+<path d="M15.922,20.143 L16.479,20.143 L16.479,20.371 L15.922,20.371Z" fill="#33413d"><title>Lower boot.002</title></path>
+<path d="M32.582,20.143 L33.139,20.143 L33.139,20.371 L32.582,20.371Z" fill="#33413d"><title>Lower boot.003</title></path>
+<path d="M38.071,20.143 L38.628,20.143 L38.628,20.371 L38.071,20.371Z" fill="#33413d"><title>Lower boot.004</title></path>
+<path d="M43.582,20.143 L44.139,20.143 L44.139,20.371 L43.582,20.371Z" fill="#33413d"><title>Lower boot.005</title></path>
+<path d="M22.492,0.080 L23.049,0.080 L23.049,0.307 L22.492,0.307Z" fill="#33413d"><title>Lower boot.006</title></path>
+<path d="M26.941,0.080 L27.498,0.080 L27.498,0.307 L26.941,0.307Z" fill="#33413d"><title>Lower boot.007</title></path>
+<path d="M32.582,0.080 L33.139,0.080 L33.139,0.307 L32.582,0.307Z" fill="#33413d"><title>Lower boot.008</title></path>
+<path d="M0.079,6.721 L0.306,6.721 L0.307,7.279 L0.080,7.279Z" fill="#33413d"><title>Lower boot.009</title></path>
+<path d="M0.079,13.252 L0.306,13.252 L0.307,13.808 L0.080,13.808Z" fill="#33413d"><title>Lower boot.010</title></path>
+<path d="M48.694,6.721 L48.920,6.721 L48.920,7.279 L48.694,7.279Z" fill="#33413d"><title>Lower boot.011</title></path>
+<path d="M48.694,13.252 L48.920,13.252 L48.920,13.808 L48.694,13.808Z" fill="#33413d"><title>Lower boot.012</title></path>
+</g>
+<g id="07_Partitions" inkscape:groupmode="layer" inkscape:label="07 Partitions">
+<path d="M0.000,3.148 L1.664,3.148 L1.664,3.172 L0.000,3.172Z" fill="#92b4b9"><title>Full glass</title></path>
+<path d="M1.664,3.148 L3.328,3.148 L3.328,3.172 L1.664,3.172Z" fill="#92b4b9"><title>Full glass.001</title></path>
+<path d="M0.000,3.081 L3.328,3.081 L3.328,3.239 L0.000,3.239Z" fill="#384346"><title>Skirt</title></path>
+<path d="M3.380,3.127 L4.260,3.127 L4.260,3.194 L3.380,3.194Z" fill="#c8a076"><title>Door leaf</title></path>
+<path d="M4.312,3.148 L4.978,3.148 L4.978,3.172 L4.312,3.172Z" fill="#92b4b9"><title>Full glass.002</title></path>
+<path d="M4.312,3.081 L4.978,3.081 L4.978,3.239 L4.312,3.239Z" fill="#384346"><title>Skirt.001</title></path>
+<path d="M5.030,3.127 L5.910,3.127 L5.910,3.194 L5.030,3.194Z" fill="#c8a076"><title>Door leaf.001</title></path>
+<path d="M5.962,3.148 L7.376,3.148 L7.376,3.172 L5.962,3.172Z" fill="#92b4b9"><title>Full glass.003</title></path>
+<path d="M7.376,3.148 L8.790,3.148 L8.790,3.172 L7.376,3.172Z" fill="#92b4b9"><title>Full glass.004</title></path>
+<path d="M5.962,3.081 L8.790,3.081 L8.790,3.239 L5.962,3.239Z" fill="#384346"><title>Skirt.002</title></path>
+<path d="M4.508,-0.000 L4.532,0.000 L4.532,1.580 L4.508,1.580Z" fill="#92b4b9"><title>Full glass.005</title></path>
+<path d="M4.508,1.580 L4.532,1.580 L4.532,3.160 L4.508,3.160Z" fill="#92b4b9"><title>Full glass.006</title></path>
+<path d="M4.441,-0.000 L4.599,0.000 L4.599,3.160 L4.441,3.160Z" fill="#384346"><title>Skirt.003</title></path>
+<path d="M8.722,-0.000 L8.858,0.000 L8.858,3.160 L8.722,3.160Z" fill="#384346"><title>Painted stud wall</title></path>
+<path d="M8.711,-0.000 L8.869,0.000 L8.869,3.160 L8.711,3.160Z" fill="#384346"><title>Skirt.004</title></path>
+<path d="M8.790,3.092 L17.208,3.092 L17.208,3.228 L8.790,3.228Z" fill="#384346"><title>Painted stud wall.001</title></path>
+<path d="M8.790,3.081 L17.208,3.081 L17.208,3.239 L8.790,3.239Z" fill="#384346"><title>Skirt.005</title></path>
+<path d="M17.260,3.127 L18.140,3.127 L18.140,3.194 L17.260,3.194Z" fill="#c8a076"><title>Door leaf.002</title></path>
+<path d="M18.192,3.092 L18.788,3.092 L18.788,3.228 L18.192,3.228Z" fill="#384346"><title>Painted stud wall.002</title></path>
+<path d="M18.192,3.081 L18.788,3.081 L18.788,3.239 L18.192,3.239Z" fill="#384346"><title>Skirt.006</title></path>
+<path d="M18.840,3.127 L19.720,3.127 L19.720,3.194 L18.840,3.194Z" fill="#c8a076"><title>Door leaf.003</title></path>
+<path d="M19.772,3.092 L20.050,3.092 L20.050,3.228 L19.772,3.228Z" fill="#384346"><title>Painted stud wall.003</title></path>
+<path d="M19.772,3.081 L20.050,3.081 L20.050,3.239 L19.772,3.239Z" fill="#384346"><title>Skirt.007</title></path>
+<path d="M19.983,-0.000 L20.117,0.000 L20.117,3.160 L19.983,3.160Z" fill="#384346"><title>Painted stud wall.004</title></path>
+<path d="M19.971,-0.000 L20.129,0.000 L20.129,3.160 L19.971,3.160Z" fill="#384346"><title>Skirt.008</title></path>
+<path d="M27.021,9.240 L27.179,9.240 L27.179,13.730 L27.021,13.730Z" fill="#384346"><title>Skirt.009</title></path>
+<path d="M27.100,9.172 L29.338,9.172 L29.338,9.307 L27.100,9.307Z" fill="#384346"><title>Painted stud wall.006</title></path>
+<path d="M27.100,9.161 L29.338,9.161 L29.338,9.319 L27.100,9.319Z" fill="#384346"><title>Skirt.010</title></path>
+<path d="M29.390,9.207 L30.270,9.207 L30.270,9.273 L29.390,9.273Z" fill="#c8a076"><title>Door leaf.004</title></path>
+<path d="M30.322,9.172 L30.770,9.172 L30.770,9.307 L30.322,9.307Z" fill="#384346"><title>Painted stud wall.007</title></path>
+<path d="M30.322,9.161 L30.770,9.161 L30.770,9.319 L30.322,9.319Z" fill="#384346"><title>Skirt.011</title></path>
+<path d="M30.819,9.194 L32.889,11.404 L32.791,11.496 L30.721,9.286Z" fill="#384346"><title>Painted stud wall.008</title></path>
+<path d="M30.828,9.186 L32.898,11.396 L32.782,11.504 L30.712,9.294Z" fill="#384346"><title>Skirt.012</title></path>
+<path d="M32.772,11.450 L32.908,11.450 L32.908,12.048 L32.772,12.048Z" fill="#384346"><title>Painted stud wall.009</title></path>
+<path d="M32.761,11.450 L32.919,11.450 L32.919,12.048 L32.761,12.048Z" fill="#384346"><title>Skirt.013</title></path>
+<path d="M32.806,12.100 L32.874,12.100 L32.874,12.980 L32.806,12.980Z" fill="#c8a076"><title>Door leaf.005</title></path>
+<path d="M32.772,13.032 L32.908,13.032 L32.908,13.818 L32.772,13.818Z" fill="#384346"><title>Painted stud wall.010</title></path>
+<path d="M32.761,13.032 L32.919,13.032 L32.919,13.818 L32.761,13.818Z" fill="#384346"><title>Skirt.014</title></path>
+<path d="M32.806,13.870 L32.874,13.870 L32.874,14.750 L32.806,14.750Z" fill="#c8a076"><title>Door leaf.006</title></path>
+<path d="M32.772,14.802 L32.908,14.802 L32.908,15.238 L32.772,15.238Z" fill="#384346"><title>Painted stud wall.011</title></path>
+<path d="M32.761,14.802 L32.919,14.802 L32.919,15.238 L32.761,15.238Z" fill="#384346"><title>Skirt.015</title></path>
+<path d="M32.806,15.290 L32.874,15.290 L32.874,16.170 L32.806,16.170Z" fill="#c8a076"><title>Door leaf.007</title></path>
+<path d="M32.772,16.222 L32.908,16.222 L32.908,20.450 L32.772,20.450Z" fill="#384346"><title>Painted stud wall.012</title></path>
+<path d="M32.761,16.222 L32.919,16.222 L32.919,20.450 L32.761,20.450Z" fill="#384346"><title>Skirt.016</title></path>
+<path d="M27.100,13.662 L32.840,13.662 L32.840,13.797 L27.100,13.797Z" fill="#384346"><title>Painted stud wall.013</title></path>
+<path d="M27.100,13.651 L32.840,13.651 L32.840,13.809 L27.100,13.809Z" fill="#384346"><title>Skirt.017</title></path>
+<path d="M29.582,15.982 L32.840,15.982 L32.840,16.118 L29.582,16.117Z" fill="#384346"><title>Painted stud wall.014</title></path>
+<path d="M29.582,15.971 L32.840,15.971 L32.840,16.129 L29.582,16.129Z" fill="#384346"><title>Skirt.018</title></path>
+<path d="M28.650,16.016 L29.530,16.016 L29.530,16.083 L28.650,16.083Z" fill="#c8a076"><title>Door leaf.008</title></path>
+<path d="M27.100,15.982 L28.598,15.982 L28.598,16.117 L27.100,16.117Z" fill="#384346"><title>Painted stud wall.015</title></path>
+<path d="M27.100,15.971 L28.598,15.971 L28.598,16.129 L27.100,16.129Z" fill="#384346"><title>Skirt.019</title></path>
+<path d="M34.292,14.020 L34.428,14.020 L34.428,15.528 L34.292,15.528Z" fill="#384346"><title>Painted stud wall.016</title></path>
+<path d="M34.281,14.020 L34.439,14.020 L34.439,15.528 L34.281,15.528Z" fill="#384346"><title>Skirt.020</title></path>
+<path d="M34.326,15.580 L34.394,15.580 L34.394,16.460 L34.326,16.460Z" fill="#c8a076"><title>Door leaf.009</title></path>
+<path d="M34.292,16.512 L34.428,16.512 L34.428,18.188 L34.292,18.188Z" fill="#384346"><title>Painted stud wall.017</title></path>
+<path d="M34.281,16.512 L34.439,16.512 L34.439,18.188 L34.281,18.188Z" fill="#384346"><title>Skirt.021</title></path>
+<path d="M34.326,18.240 L34.394,18.240 L34.394,19.120 L34.326,19.120Z" fill="#c8a076"><title>Door leaf.010</title></path>
+<path d="M34.292,19.172 L34.428,19.172 L34.428,20.450 L34.292,20.450Z" fill="#384346"><title>Painted stud wall.018</title></path>
+<path d="M34.281,19.172 L34.439,19.172 L34.439,20.450 L34.281,20.450Z" fill="#384346"><title>Skirt.022</title></path>
+<path d="M34.360,13.953 L36.870,13.953 L36.870,14.088 L34.360,14.088Z" fill="#384346"><title>Painted stud wall.019</title></path>
+<path d="M34.360,13.941 L36.870,13.941 L36.870,14.099 L34.360,14.099Z" fill="#384346"><title>Skirt.023</title></path>
+<path d="M36.802,14.020 L36.938,14.020 L36.938,20.450 L36.802,20.450Z" fill="#384346"><title>Painted stud wall.020</title></path>
+<path d="M36.791,14.020 L36.949,14.020 L36.949,20.450 L36.791,20.450Z" fill="#384346"><title>Skirt.024</title></path>
+<path d="M33.638,-0.000 L33.662,0.000 L33.662,0.478 L33.638,0.478Z" fill="#92b4b9"><title>Full glass.007</title></path>
+<path d="M33.571,-0.000 L33.729,0.000 L33.729,0.478 L33.571,0.478Z" fill="#384346"><title>Skirt.025</title></path>
+<path d="M33.617,0.530 L33.684,0.530 L33.684,1.410 L33.617,1.410Z" fill="#c8a076"><title>Door leaf.011</title></path>
+<path d="M33.638,1.462 L33.662,1.462 L33.662,2.968 L33.638,2.968Z" fill="#92b4b9"><title>Full glass.008</title></path>
+<path d="M33.571,1.462 L33.729,1.462 L33.729,2.968 L33.571,2.968Z" fill="#384346"><title>Skirt.026</title></path>
+<path d="M33.617,3.020 L33.684,3.020 L33.684,3.900 L33.617,3.900Z" fill="#c8a076"><title>Door leaf.012</title></path>
+<path d="M33.638,3.952 L33.662,3.952 L33.662,5.768 L33.638,5.768Z" fill="#92b4b9"><title>Full glass.009</title></path>
+<path d="M33.571,3.952 L33.729,3.952 L33.729,5.768 L33.571,5.768Z" fill="#384346"><title>Skirt.027</title></path>
+<path d="M33.617,5.820 L33.684,5.820 L33.684,6.700 L33.617,6.700Z" fill="#c8a076"><title>Door leaf.013</title></path>
+<path d="M33.638,6.752 L33.662,6.752 L33.662,7.340 L33.638,7.340Z" fill="#92b4b9"><title>Full glass.010</title></path>
+<path d="M33.571,6.752 L33.729,6.752 L33.729,7.340 L33.571,7.340Z" fill="#384346"><title>Skirt.028</title></path>
+<path d="M33.650,7.328 L35.135,7.328 L35.135,7.352 L33.650,7.352Z" fill="#92b4b9"><title>Full glass.011</title></path>
+<path d="M35.135,7.328 L36.620,7.328 L36.620,7.352 L35.135,7.352Z" fill="#92b4b9"><title>Full glass.012</title></path>
+<path d="M33.650,7.261 L36.620,7.261 L36.620,7.419 L33.650,7.419Z" fill="#384346"><title>Skirt.029</title></path>
+<path d="M33.650,2.412 L36.620,2.412 L36.620,2.548 L33.650,2.548Z" fill="#384346"><title>Painted stud wall.021</title></path>
+<path d="M33.650,2.401 L36.620,2.401 L36.620,2.559 L33.650,2.559Z" fill="#384346"><title>Skirt.030</title></path>
+<path d="M33.650,4.842 L36.620,4.842 L36.620,4.977 L33.650,4.977Z" fill="#384346"><title>Painted stud wall.022</title></path>
+<path d="M33.650,4.831 L36.620,4.831 L36.620,4.989 L33.650,4.989Z" fill="#384346"><title>Skirt.031</title></path>
+<path d="M36.552,-0.000 L36.688,0.000 L36.688,4.588 L36.552,4.588Z" fill="#384346"><title>Painted stud wall.023</title></path>
+<path d="M36.541,-0.000 L36.699,0.000 L36.699,4.588 L36.541,4.588Z" fill="#384346"><title>Skirt.032</title></path>
+<path d="M36.586,4.640 L36.653,4.640 L36.653,5.520 L36.586,5.520Z" fill="#c8a076"><title>Door leaf.014</title></path>
+<path d="M36.552,5.572 L36.688,5.572 L36.688,9.570 L36.552,9.570Z" fill="#384346"><title>Painted stud wall.024</title></path>
+<path d="M36.541,5.572 L36.699,5.572 L36.699,9.570 L36.541,9.570Z" fill="#384346"><title>Skirt.033</title></path>
+<path d="M36.620,9.502 L39.518,9.502 L39.518,9.637 L36.620,9.637Z" fill="#384346"><title>Painted stud wall.025</title></path>
+<path d="M36.620,9.491 L39.518,9.491 L39.518,9.649 L36.620,9.649Z" fill="#384346"><title>Skirt.034</title></path>
+<path d="M39.570,9.536 L40.450,9.536 L40.450,9.603 L39.570,9.603Z" fill="#c8a076"><title>Door leaf.015</title></path>
+<path d="M40.502,9.502 L43.550,9.502 L43.550,9.637 L40.502,9.637Z" fill="#384346"><title>Painted stud wall.026</title></path>
+<path d="M40.502,9.491 L43.550,9.491 L43.550,9.649 L40.502,9.649Z" fill="#384346"><title>Skirt.035</title></path>
+<path d="M43.482,-0.000 L43.618,0.000 L43.618,3.468 L43.482,3.468Z" fill="#384346"><title>Painted stud wall.027</title></path>
+<path d="M43.471,-0.000 L43.629,0.000 L43.629,3.468 L43.471,3.468Z" fill="#384346"><title>Skirt.036</title></path>
+<path d="M43.516,3.520 L43.583,3.520 L43.583,4.400 L43.516,4.400Z" fill="#c8a076"><title>Door leaf.016</title></path>
+<path d="M43.482,4.452 L43.618,4.452 L43.618,9.570 L43.482,9.570Z" fill="#384346"><title>Painted stud wall.028</title></path>
+<path d="M43.471,4.452 L43.629,4.452 L43.629,9.570 L43.471,9.570Z" fill="#384346"><title>Skirt.037</title></path>
+<path d="M36.620,3.552 L37.428,3.552 L37.428,3.688 L36.620,3.688Z" fill="#384346"><title>Painted stud wall.029</title></path>
+<path d="M36.620,3.541 L37.428,3.541 L37.428,3.699 L36.620,3.699Z" fill="#384346"><title>Skirt.038</title></path>
+<path d="M37.480,3.586 L38.360,3.586 L38.360,3.653 L37.480,3.653Z" fill="#c8a076"><title>Door leaf.017</title></path>
+<path d="M38.412,3.552 L40.758,3.552 L40.758,3.688 L38.412,3.688Z" fill="#384346"><title>Painted stud wall.030</title></path>
+<path d="M38.412,3.541 L40.758,3.541 L40.758,3.699 L38.412,3.699Z" fill="#384346"><title>Skirt.039</title></path>
+<path d="M40.810,3.586 L41.690,3.586 L41.690,3.653 L40.810,3.653Z" fill="#c8a076"><title>Door leaf.018</title></path>
+<path d="M41.742,3.552 L43.550,3.552 L43.550,3.688 L41.742,3.688Z" fill="#384346"><title>Painted stud wall.031</title></path>
+<path d="M41.742,3.541 L43.550,3.541 L43.550,3.699 L41.742,3.699Z" fill="#384346"><title>Skirt.040</title></path>
+<path d="M38.040,6.802 L39.018,6.802 L39.018,6.938 L38.040,6.938Z" fill="#384346"><title>Painted stud wall.032</title></path>
+<path d="M38.040,6.791 L39.018,6.791 L39.018,6.949 L38.040,6.949Z" fill="#384346"><title>Skirt.041</title></path>
+<path d="M39.070,6.836 L39.950,6.836 L39.950,6.904 L39.070,6.904Z" fill="#c8a076"><title>Door leaf.019</title></path>
+<path d="M40.002,6.802 L41.578,6.802 L41.578,6.938 L40.002,6.938Z" fill="#384346"><title>Painted stud wall.033</title></path>
+<path d="M40.002,6.791 L41.578,6.791 L41.578,6.949 L40.002,6.949Z" fill="#384346"><title>Skirt.042</title></path>
+<path d="M41.630,6.836 L42.510,6.836 L42.510,6.904 L41.630,6.904Z" fill="#c8a076"><title>Door leaf.020</title></path>
+<path d="M42.562,6.802 L43.550,6.802 L43.550,6.938 L42.562,6.938Z" fill="#384346"><title>Painted stud wall.034</title></path>
+<path d="M42.562,6.791 L43.550,6.791 L43.550,6.949 L42.562,6.949Z" fill="#384346"><title>Skirt.043</title></path>
+<path d="M40.772,3.620 L40.908,3.620 L40.908,6.870 L40.772,6.870Z" fill="#384346"><title>Painted stud wall.035</title></path>
+<path d="M40.761,3.620 L40.919,3.620 L40.919,6.870 L40.761,6.870Z" fill="#384346"><title>Skirt.044</title></path>
+<path d="M46.158,4.690 L46.182,4.690 L46.182,5.778 L46.158,5.778Z" fill="#92b4b9"><title>Full glass.013</title></path>
+<path d="M46.091,4.690 L46.249,4.690 L46.249,5.778 L46.091,5.778Z" fill="#384346"><title>Skirt.045</title></path>
+<path d="M46.136,5.830 L46.203,5.830 L46.203,6.710 L46.136,6.710Z" fill="#c8a076"><title>Door leaf.021</title></path>
+<path d="M46.158,6.762 L46.182,6.762 L46.182,7.758 L46.158,7.758Z" fill="#92b4b9"><title>Full glass.014</title></path>
+<path d="M46.091,6.762 L46.249,6.762 L46.249,7.758 L46.091,7.758Z" fill="#384346"><title>Skirt.046</title></path>
+<path d="M46.136,7.810 L46.203,7.810 L46.203,8.690 L46.136,8.690Z" fill="#c8a076"><title>Door leaf.022</title></path>
+<path d="M46.158,8.742 L46.182,8.742 L46.182,9.540 L46.158,9.540Z" fill="#92b4b9"><title>Full glass.015</title></path>
+<path d="M46.091,8.742 L46.249,8.742 L46.249,9.540 L46.091,9.540Z" fill="#384346"><title>Skirt.047</title></path>
+<path d="M46.170,4.678 L47.585,4.678 L47.585,4.702 L46.170,4.702Z" fill="#92b4b9"><title>Full glass.016</title></path>
+<path d="M47.585,4.678 L49.000,4.678 L49.000,4.702 L47.585,4.702Z" fill="#92b4b9"><title>Full glass.017</title></path>
+<path d="M46.170,4.611 L49.000,4.611 L49.000,4.769 L46.170,4.769Z" fill="#384346"><title>Skirt.048</title></path>
+<path d="M46.170,7.098 L47.585,7.098 L47.585,7.122 L46.170,7.122Z" fill="#92b4b9"><title>Full glass.018</title></path>
+<path d="M47.585,7.098 L49.000,7.098 L49.000,7.122 L47.585,7.122Z" fill="#92b4b9"><title>Full glass.019</title></path>
+<path d="M46.170,7.031 L49.000,7.031 L49.000,7.189 L46.170,7.189Z" fill="#384346"><title>Skirt.049</title></path>
+<path d="M46.170,9.528 L47.585,9.528 L47.585,9.552 L46.170,9.552Z" fill="#92b4b9"><title>Full glass.020</title></path>
+<path d="M47.585,9.528 L49.000,9.528 L49.000,9.552 L47.585,9.552Z" fill="#92b4b9"><title>Full glass.021</title></path>
+<path d="M46.170,9.461 L49.000,9.461 L49.000,9.619 L46.170,9.619Z" fill="#384346"><title>Skirt.050</title></path>
+<path d="M43.550,4.622 L43.908,4.622 L43.908,4.758 L43.550,4.758Z" fill="#384346"><title>Painted stud wall.036</title></path>
+<path d="M43.550,4.611 L43.908,4.611 L43.908,4.769 L43.550,4.769Z" fill="#384346"><title>Skirt.051</title></path>
+<path d="M43.960,4.656 L44.840,4.656 L44.840,4.724 L43.960,4.724Z" fill="#c8a076"><title>Door leaf.023</title></path>
+<path d="M44.892,4.622 L46.170,4.622 L46.170,4.758 L44.892,4.758Z" fill="#384346"><title>Painted stud wall.037</title></path>
+<path d="M44.892,4.611 L46.170,4.611 L46.170,4.769 L44.892,4.769Z" fill="#384346"><title>Skirt.052</title></path>
+</g>
+<g id="08_Workstations" inkscape:groupmode="layer" inkscape:label="08 Workstations">
+<path d="M1.225,9.480 L4.675,9.480 L4.675,11.000 L1.225,11.000Z" fill="#ac8a6e"><title>Walnut worktop</title></path>
+<path d="M1.410,10.147 L4.490,10.147 L4.490,10.333 L1.410,10.333Z" fill="#b6b8ac"><title>Cable raceway</title></path>
+<path d="M1.553,9.099 L2.047,9.099 L2.047,9.567 L1.553,9.567Z" fill="#b6b8ac"><title>Moulded shell</title></path>
+<path d="M1.552,9.098 L2.048,9.098 L2.048,9.568 L1.552,9.568Z" fill="#b6b8ac"><title>Contoured cushion</title></path>
+<path d="M1.562,8.980 L2.038,8.980 L2.038,9.132 L1.562,9.132Z" fill="#b6b8ac"><title>Tensioned weave</title></path>
+<path d="M3.853,9.099 L4.347,9.099 L4.347,9.567 L3.853,9.567Z" fill="#b6b8ac"><title>Moulded shell.001</title></path>
+<path d="M3.852,9.098 L4.348,9.098 L4.348,9.568 L3.852,9.568Z" fill="#b6b8ac"><title>Contoured cushion.001</title></path>
+<path d="M3.862,8.980 L4.338,8.980 L4.338,9.132 L3.862,9.132Z" fill="#b6b8ac"><title>Tensioned weave.001</title></path>
+<path d="M1.553,10.913 L2.047,10.913 L2.047,11.381 L1.553,11.381Z" fill="#b6b8ac"><title>Moulded shell.002</title></path>
+<path d="M1.552,10.912 L2.048,10.912 L2.048,11.382 L1.552,11.382Z" fill="#b6b8ac"><title>Contoured cushion.002</title></path>
+<path d="M1.562,11.348 L2.038,11.348 L2.038,11.500 L1.562,11.500Z" fill="#b6b8ac"><title>Tensioned weave.002</title></path>
+<path d="M3.853,10.913 L4.347,10.913 L4.347,11.381 L3.853,11.381Z" fill="#b6b8ac"><title>Moulded shell.003</title></path>
+<path d="M3.852,10.912 L4.348,10.912 L4.348,11.382 L3.852,11.382Z" fill="#b6b8ac"><title>Contoured cushion.003</title></path>
+<path d="M3.862,11.348 L4.338,11.348 L4.338,11.500 L3.862,11.500Z" fill="#b6b8ac"><title>Tensioned weave.003</title></path>
+<path d="M5.225,9.480 L8.675,9.480 L8.675,11.000 L5.225,11.000Z" fill="#ac8a6e"><title>Walnut worktop.001</title></path>
+<path d="M5.410,10.147 L8.490,10.147 L8.490,10.333 L5.410,10.333Z" fill="#b6b8ac"><title>Cable raceway.001</title></path>
+<path d="M5.553,9.099 L6.047,9.099 L6.047,9.567 L5.553,9.567Z" fill="#b6b8ac"><title>Moulded shell.004</title></path>
+<path d="M5.552,9.098 L6.048,9.098 L6.048,9.568 L5.552,9.568Z" fill="#b6b8ac"><title>Contoured cushion.004</title></path>
+<path d="M5.562,8.980 L6.038,8.980 L6.038,9.132 L5.562,9.132Z" fill="#b6b8ac"><title>Tensioned weave.004</title></path>
+<path d="M7.853,9.099 L8.347,9.099 L8.347,9.567 L7.853,9.567Z" fill="#b6b8ac"><title>Moulded shell.005</title></path>
+<path d="M7.852,9.098 L8.348,9.098 L8.348,9.568 L7.852,9.568Z" fill="#b6b8ac"><title>Contoured cushion.005</title></path>
+<path d="M7.862,8.980 L8.338,8.980 L8.338,9.132 L7.862,9.132Z" fill="#b6b8ac"><title>Tensioned weave.005</title></path>
+<path d="M5.553,10.913 L6.047,10.913 L6.047,11.381 L5.553,11.381Z" fill="#b6b8ac"><title>Moulded shell.006</title></path>
+<path d="M5.552,10.912 L6.048,10.912 L6.048,11.382 L5.552,11.382Z" fill="#b6b8ac"><title>Contoured cushion.006</title></path>
+<path d="M5.562,11.348 L6.038,11.348 L6.038,11.500 L5.562,11.500Z" fill="#b6b8ac"><title>Tensioned weave.006</title></path>
+<path d="M7.853,10.913 L8.347,10.913 L8.347,11.381 L7.853,11.381Z" fill="#b6b8ac"><title>Moulded shell.007</title></path>
+<path d="M7.852,10.912 L8.348,10.912 L8.348,11.382 L7.852,11.382Z" fill="#b6b8ac"><title>Contoured cushion.007</title></path>
+<path d="M7.862,11.348 L8.338,11.348 L8.338,11.500 L7.862,11.500Z" fill="#b6b8ac"><title>Tensioned weave.007</title></path>
+<path d="M9.255,9.480 L12.705,9.480 L12.705,11.000 L9.255,11.000Z" fill="#ac8a6e"><title>Walnut worktop.002</title></path>
+<path d="M9.440,10.147 L12.520,10.147 L12.520,10.333 L9.440,10.333Z" fill="#b6b8ac"><title>Cable raceway.002</title></path>
+<path d="M9.583,9.099 L10.077,9.099 L10.077,9.567 L9.583,9.567Z" fill="#b6b8ac"><title>Moulded shell.008</title></path>
+<path d="M9.582,9.098 L10.078,9.098 L10.078,9.568 L9.582,9.568Z" fill="#b6b8ac"><title>Contoured cushion.008</title></path>
+<path d="M9.592,8.980 L10.068,8.980 L10.068,9.132 L9.592,9.132Z" fill="#b6b8ac"><title>Tensioned weave.008</title></path>
+<path d="M11.883,9.099 L12.377,9.099 L12.377,9.567 L11.883,9.567Z" fill="#b6b8ac"><title>Moulded shell.009</title></path>
+<path d="M11.882,9.098 L12.378,9.098 L12.378,9.568 L11.882,9.568Z" fill="#b6b8ac"><title>Contoured cushion.009</title></path>
+<path d="M11.892,8.980 L12.368,8.980 L12.368,9.132 L11.892,9.132Z" fill="#b6b8ac"><title>Tensioned weave.009</title></path>
+<path d="M9.583,10.913 L10.077,10.913 L10.077,11.381 L9.583,11.381Z" fill="#b6b8ac"><title>Moulded shell.010</title></path>
+<path d="M9.582,10.912 L10.078,10.912 L10.078,11.382 L9.582,11.382Z" fill="#b6b8ac"><title>Contoured cushion.010</title></path>
+<path d="M9.592,11.348 L10.068,11.348 L10.068,11.500 L9.592,11.500Z" fill="#b6b8ac"><title>Tensioned weave.010</title></path>
+<path d="M11.883,10.913 L12.377,10.913 L12.377,11.381 L11.883,11.381Z" fill="#b6b8ac"><title>Moulded shell.011</title></path>
+<path d="M11.882,10.912 L12.378,10.912 L12.378,11.382 L11.882,11.382Z" fill="#b6b8ac"><title>Contoured cushion.011</title></path>
+<path d="M11.892,11.348 L12.368,11.348 L12.368,11.500 L11.892,11.500Z" fill="#b6b8ac"><title>Tensioned weave.011</title></path>
+<path d="M13.275,9.480 L16.725,9.480 L16.725,11.000 L13.275,11.000Z" fill="#ac8a6e"><title>Walnut worktop.003</title></path>
+<path d="M13.460,10.147 L16.540,10.147 L16.540,10.333 L13.460,10.333Z" fill="#b6b8ac"><title>Cable raceway.003</title></path>
+<path d="M13.603,9.099 L14.097,9.099 L14.097,9.567 L13.603,9.567Z" fill="#b6b8ac"><title>Moulded shell.012</title></path>
+<path d="M13.602,9.098 L14.098,9.098 L14.098,9.568 L13.602,9.568Z" fill="#b6b8ac"><title>Contoured cushion.012</title></path>
+<path d="M13.612,8.980 L14.088,8.980 L14.088,9.132 L13.612,9.132Z" fill="#b6b8ac"><title>Tensioned weave.012</title></path>
+<path d="M13.473,9.629 L14.227,9.629 L14.227,10.099 L13.473,10.099Z" fill="#b6b8ac"><title>Lift base</title></path>
+<path d="M13.437,9.622 L14.264,9.622 L14.264,10.147 L13.437,10.147Z" fill="#b6b8ac"><title>Lift surface</title></path>
+<path d="M13.463,9.512 L14.237,9.512 L14.237,9.763 L13.463,9.763Z" fill="#b6b8ac"><title>Keyboard shelf</title></path>
+<path d="M13.948,9.689 L13.979,9.909 L13.652,9.955 L13.621,9.735Z" fill="#b6b8ac"><title>Aluminium case</title></path>
+<path d="M15.903,9.055 L16.397,9.055 L16.397,9.523 L15.903,9.523Z" fill="#b6b8ac"><title>Moulded shell.013</title></path>
+<path d="M15.902,9.054 L16.398,9.054 L16.398,9.524 L15.902,9.524Z" fill="#b6b8ac"><title>Contoured cushion.013</title></path>
+<path d="M15.912,8.936 L16.388,8.936 L16.388,9.088 L15.912,9.088Z" fill="#b6b8ac"><title>Tensioned weave.013</title></path>
+<path d="M16.071,9.599 L16.437,9.599 L16.437,9.729 L16.071,9.729Z" fill="#b6b8ac"><title>Keyboard</title></path>
+<path d="M13.603,10.913 L14.097,10.913 L14.097,11.381 L13.603,11.381Z" fill="#b6b8ac"><title>Moulded shell.014</title></path>
+<path d="M13.602,10.912 L14.098,10.912 L14.098,11.382 L13.602,11.382Z" fill="#b6b8ac"><title>Contoured cushion.014</title></path>
+<path d="M13.612,11.348 L14.088,11.348 L14.088,11.500 L13.612,11.500Z" fill="#b6b8ac"><title>Tensioned weave.014</title></path>
+<path d="M13.473,10.381 L14.227,10.381 L14.227,10.851 L13.473,10.851Z" fill="#b6b8ac"><title>Lift base.001</title></path>
+<path d="M13.437,10.333 L14.264,10.333 L14.264,10.858 L13.437,10.858Z" fill="#b6b8ac"><title>Lift surface.001</title></path>
+<path d="M13.463,10.717 L14.237,10.717 L14.237,10.968 L13.463,10.967Z" fill="#b6b8ac"><title>Keyboard shelf.001</title></path>
+<path d="M15.903,10.913 L16.397,10.913 L16.397,11.381 L15.903,11.381Z" fill="#b6b8ac"><title>Moulded shell.015</title></path>
+<path d="M15.902,10.912 L16.398,10.912 L16.398,11.382 L15.902,11.382Z" fill="#b6b8ac"><title>Contoured cushion.015</title></path>
+<path d="M15.912,11.348 L16.388,11.348 L16.388,11.500 L15.912,11.500Z" fill="#b6b8ac"><title>Tensioned weave.015</title></path>
+<path d="M15.773,10.381 L16.528,10.381 L16.528,10.851 L15.773,10.851Z" fill="#b6b8ac"><title>Lift base.002</title></path>
+<path d="M15.736,10.333 L16.563,10.333 L16.563,10.858 L15.736,10.858Z" fill="#b6b8ac"><title>Lift surface.002</title></path>
+<path d="M15.763,10.717 L16.537,10.717 L16.537,10.968 L15.763,10.967Z" fill="#b6b8ac"><title>Keyboard shelf.002</title></path>
+<path d="M15.373,9.585 L15.777,9.585 L15.777,10.115 L15.373,10.115Z" fill="#b6b8ac"><title>Pedestal</title></path>
+<path d="M15.393,9.600 L15.757,9.600 L15.757,10.100 L15.393,10.100Z" fill="#b6b8ac"><title>Recessed foot</title></path>
+<path d="M1.215,15.940 L4.665,15.940 L4.665,17.460 L1.215,17.460Z" fill="#ac8a6e"><title>Walnut worktop.004</title></path>
+<path d="M1.400,16.607 L4.480,16.607 L4.480,16.793 L1.400,16.793Z" fill="#b6b8ac"><title>Cable raceway.004</title></path>
+<path d="M1.543,15.559 L2.037,15.559 L2.037,16.027 L1.543,16.027Z" fill="#b6b8ac"><title>Moulded shell.016</title></path>
+<path d="M1.542,15.558 L2.038,15.558 L2.038,16.028 L1.542,16.028Z" fill="#b6b8ac"><title>Contoured cushion.016</title></path>
+<path d="M1.552,15.440 L2.028,15.440 L2.028,15.592 L1.552,15.592Z" fill="#b6b8ac"><title>Tensioned weave.016</title></path>
+<path d="M3.843,15.559 L4.337,15.559 L4.337,16.027 L3.843,16.027Z" fill="#b6b8ac"><title>Moulded shell.017</title></path>
+<path d="M3.842,15.558 L4.338,15.558 L4.338,16.028 L3.842,16.028Z" fill="#b6b8ac"><title>Contoured cushion.017</title></path>
+<path d="M3.852,15.440 L4.328,15.440 L4.328,15.592 L3.852,15.592Z" fill="#b6b8ac"><title>Tensioned weave.017</title></path>
+<path d="M1.543,17.373 L2.037,17.373 L2.037,17.841 L1.543,17.841Z" fill="#b6b8ac"><title>Moulded shell.018</title></path>
+<path d="M1.542,17.372 L2.038,17.372 L2.038,17.842 L1.542,17.842Z" fill="#b6b8ac"><title>Contoured cushion.018</title></path>
+<path d="M1.552,17.808 L2.028,17.808 L2.028,17.960 L1.552,17.960Z" fill="#b6b8ac"><title>Tensioned weave.018</title></path>
+<path d="M3.843,17.373 L4.337,17.373 L4.337,17.841 L3.843,17.841Z" fill="#b6b8ac"><title>Moulded shell.019</title></path>
+<path d="M3.842,17.372 L4.338,17.372 L4.338,17.842 L3.842,17.842Z" fill="#b6b8ac"><title>Contoured cushion.019</title></path>
+<path d="M3.852,17.808 L4.328,17.808 L4.328,17.960 L3.852,17.960Z" fill="#b6b8ac"><title>Tensioned weave.019</title></path>
+<path d="M5.225,15.940 L8.675,15.940 L8.675,17.460 L5.225,17.460Z" fill="#ac8a6e"><title>Walnut worktop.005</title></path>
+<path d="M5.410,16.607 L8.490,16.607 L8.490,16.793 L5.410,16.793Z" fill="#b6b8ac"><title>Cable raceway.005</title></path>
+<path d="M5.553,15.559 L6.047,15.559 L6.047,16.027 L5.553,16.027Z" fill="#b6b8ac"><title>Moulded shell.020</title></path>
+<path d="M5.552,15.558 L6.048,15.558 L6.048,16.028 L5.552,16.028Z" fill="#b6b8ac"><title>Contoured cushion.020</title></path>
+<path d="M5.562,15.440 L6.038,15.440 L6.038,15.592 L5.562,15.592Z" fill="#b6b8ac"><title>Tensioned weave.020</title></path>
+<path d="M5.422,16.089 L6.177,16.089 L6.177,16.559 L5.422,16.559Z" fill="#b6b8ac"><title>Lift base.003</title></path>
+<path d="M5.386,16.083 L6.213,16.083 L6.213,16.608 L5.386,16.608Z" fill="#b6b8ac"><title>Lift surface.003</title></path>
+<path d="M5.413,15.973 L6.187,15.973 L6.187,16.224 L5.413,16.224Z" fill="#b6b8ac"><title>Keyboard shelf.003</title></path>
+<path d="M7.853,15.559 L8.347,15.559 L8.347,16.027 L7.853,16.027Z" fill="#b6b8ac"><title>Moulded shell.021</title></path>
+<path d="M7.852,15.558 L8.348,15.558 L8.348,16.028 L7.852,16.028Z" fill="#b6b8ac"><title>Contoured cushion.021</title></path>
+<path d="M7.862,15.440 L8.338,15.440 L8.338,15.592 L7.862,15.592Z" fill="#b6b8ac"><title>Tensioned weave.021</title></path>
+<path d="M7.722,16.089 L8.477,16.089 L8.477,16.559 L7.722,16.559Z" fill="#b6b8ac"><title>Lift base.004</title></path>
+<path d="M7.686,16.083 L8.513,16.083 L8.513,16.608 L7.686,16.608Z" fill="#b6b8ac"><title>Lift surface.004</title></path>
+<path d="M7.713,15.973 L8.487,15.973 L8.487,16.224 L7.713,16.224Z" fill="#b6b8ac"><title>Keyboard shelf.004</title></path>
+<path d="M5.553,17.373 L6.047,17.373 L6.047,17.841 L5.553,17.841Z" fill="#b6b8ac"><title>Moulded shell.022</title></path>
+<path d="M5.552,17.372 L6.048,17.372 L6.048,17.842 L5.552,17.842Z" fill="#b6b8ac"><title>Contoured cushion.022</title></path>
+<path d="M5.562,17.808 L6.038,17.808 L6.038,17.960 L5.562,17.960Z" fill="#b6b8ac"><title>Tensioned weave.022</title></path>
+<path d="M5.422,16.841 L6.177,16.841 L6.177,17.311 L5.422,17.311Z" fill="#b6b8ac"><title>Lift base.005</title></path>
+<path d="M5.386,16.792 L6.213,16.792 L6.213,17.318 L5.386,17.318Z" fill="#b6b8ac"><title>Lift surface.005</title></path>
+<path d="M5.413,17.177 L6.187,17.177 L6.187,17.427 L5.413,17.427Z" fill="#b6b8ac"><title>Keyboard shelf.005</title></path>
+<path d="M7.853,17.373 L8.347,17.373 L8.347,17.841 L7.853,17.841Z" fill="#b6b8ac"><title>Moulded shell.023</title></path>
+<path d="M7.852,17.372 L8.348,17.372 L8.348,17.842 L7.852,17.842Z" fill="#b6b8ac"><title>Contoured cushion.023</title></path>
+<path d="M7.862,17.808 L8.338,17.808 L8.338,17.960 L7.862,17.960Z" fill="#b6b8ac"><title>Tensioned weave.023</title></path>
+<path d="M7.722,16.841 L8.477,16.841 L8.477,17.311 L7.722,17.311Z" fill="#b6b8ac"><title>Lift base.006</title></path>
+<path d="M7.686,16.792 L8.513,16.792 L8.513,17.318 L7.686,17.318Z" fill="#b6b8ac"><title>Lift surface.006</title></path>
+<path d="M7.713,17.177 L8.487,17.177 L8.487,17.427 L7.713,17.427Z" fill="#b6b8ac"><title>Keyboard shelf.006</title></path>
+<path d="M7.881,17.248 L8.246,17.248 L8.246,17.378 L7.881,17.378Z" fill="#b6b8ac"><title>Keyboard.001</title></path>
+<path d="M7.323,16.045 L7.727,16.045 L7.727,16.575 L7.323,16.575Z" fill="#b6b8ac"><title>Pedestal.001</title></path>
+<path d="M7.343,16.060 L7.707,16.060 L7.707,16.560 L7.343,16.560Z" fill="#b6b8ac"><title>Recessed foot.001</title></path>
+<path d="M9.255,15.940 L12.705,15.940 L12.705,17.460 L9.255,17.460Z" fill="#ac8a6e"><title>Walnut worktop.006</title></path>
+<path d="M9.440,16.607 L12.520,16.607 L12.520,16.793 L9.440,16.793Z" fill="#b6b8ac"><title>Cable raceway.006</title></path>
+<path d="M9.583,15.559 L10.077,15.559 L10.077,16.027 L9.583,16.027Z" fill="#b6b8ac"><title>Moulded shell.024</title></path>
+<path d="M9.582,15.558 L10.078,15.558 L10.078,16.028 L9.582,16.028Z" fill="#b6b8ac"><title>Contoured cushion.024</title></path>
+<path d="M9.592,15.440 L10.068,15.440 L10.068,15.592 L9.592,15.592Z" fill="#b6b8ac"><title>Tensioned weave.024</title></path>
+<path d="M9.453,16.089 L10.207,16.089 L10.207,16.559 L9.453,16.559Z" fill="#b6b8ac"><title>Lift base.007</title></path>
+<path d="M9.417,16.083 L10.243,16.083 L10.243,16.608 L9.417,16.608Z" fill="#b6b8ac"><title>Lift surface.007</title></path>
+<path d="M9.443,15.973 L10.217,15.973 L10.217,16.224 L9.443,16.224Z" fill="#b6b8ac"><title>Keyboard shelf.007</title></path>
+<path d="M9.928,16.149 L9.959,16.369 L9.632,16.415 L9.601,16.195Z" fill="#b6b8ac"><title>Aluminium case.001</title></path>
+<path d="M11.883,15.515 L12.377,15.515 L12.377,15.983 L11.883,15.983Z" fill="#b6b8ac"><title>Moulded shell.025</title></path>
+<path d="M11.882,15.514 L12.378,15.514 L12.378,15.984 L11.882,15.984Z" fill="#b6b8ac"><title>Contoured cushion.025</title></path>
+<path d="M11.892,15.396 L12.368,15.396 L12.368,15.548 L11.892,15.548Z" fill="#b6b8ac"><title>Tensioned weave.025</title></path>
+<path d="M12.051,16.059 L12.416,16.059 L12.416,16.189 L12.051,16.189Z" fill="#b6b8ac"><title>Keyboard.002</title></path>
+<path d="M9.583,17.373 L10.077,17.373 L10.077,17.841 L9.583,17.841Z" fill="#b6b8ac"><title>Moulded shell.026</title></path>
+<path d="M9.582,17.372 L10.078,17.372 L10.078,17.842 L9.582,17.842Z" fill="#b6b8ac"><title>Contoured cushion.026</title></path>
+<path d="M9.592,17.808 L10.068,17.808 L10.068,17.960 L9.592,17.960Z" fill="#b6b8ac"><title>Tensioned weave.026</title></path>
+<path d="M9.453,16.841 L10.207,16.841 L10.207,17.311 L9.453,17.311Z" fill="#b6b8ac"><title>Lift base.008</title></path>
+<path d="M9.417,16.792 L10.243,16.792 L10.243,17.318 L9.417,17.318Z" fill="#b6b8ac"><title>Lift surface.008</title></path>
+<path d="M9.443,17.177 L10.217,17.177 L10.217,17.427 L9.443,17.427Z" fill="#b6b8ac"><title>Keyboard shelf.008</title></path>
+<path d="M11.883,17.373 L12.377,17.373 L12.377,17.841 L11.883,17.841Z" fill="#b6b8ac"><title>Moulded shell.027</title></path>
+<path d="M11.882,17.372 L12.378,17.372 L12.378,17.842 L11.882,17.842Z" fill="#b6b8ac"><title>Contoured cushion.027</title></path>
+<path d="M11.892,17.808 L12.368,17.808 L12.368,17.960 L11.892,17.960Z" fill="#b6b8ac"><title>Tensioned weave.027</title></path>
+<path d="M11.752,16.841 L12.507,16.841 L12.507,17.311 L11.752,17.311Z" fill="#b6b8ac"><title>Lift base.009</title></path>
+<path d="M11.716,16.792 L12.543,16.792 L12.543,17.318 L11.716,17.318Z" fill="#b6b8ac"><title>Lift surface.009</title></path>
+<path d="M11.743,17.177 L12.517,17.177 L12.517,17.427 L11.743,17.427Z" fill="#b6b8ac"><title>Keyboard shelf.009</title></path>
+<path d="M11.353,16.045 L11.757,16.045 L11.757,16.575 L11.353,16.575Z" fill="#b6b8ac"><title>Pedestal.002</title></path>
+<path d="M11.373,16.060 L11.737,16.060 L11.737,16.560 L11.373,16.560Z" fill="#b6b8ac"><title>Recessed foot.002</title></path>
+<path d="M13.275,15.940 L16.725,15.940 L16.725,17.460 L13.275,17.460Z" fill="#ac8a6e"><title>Walnut worktop.007</title></path>
+<path d="M13.460,16.607 L16.540,16.607 L16.540,16.793 L13.460,16.793Z" fill="#b6b8ac"><title>Cable raceway.007</title></path>
+<path d="M13.603,15.559 L14.097,15.559 L14.097,16.027 L13.603,16.027Z" fill="#b6b8ac"><title>Moulded shell.028</title></path>
+<path d="M13.602,15.558 L14.098,15.558 L14.098,16.028 L13.602,16.028Z" fill="#b6b8ac"><title>Contoured cushion.028</title></path>
+<path d="M13.612,15.440 L14.088,15.440 L14.088,15.592 L13.612,15.592Z" fill="#b6b8ac"><title>Tensioned weave.028</title></path>
+<path d="M13.473,16.089 L14.227,16.089 L14.227,16.559 L13.473,16.559Z" fill="#b6b8ac"><title>Lift base.010</title></path>
+<path d="M13.437,16.083 L14.264,16.083 L14.264,16.608 L13.437,16.608Z" fill="#b6b8ac"><title>Lift surface.010</title></path>
+<path d="M13.463,15.973 L14.237,15.973 L14.237,16.224 L13.463,16.224Z" fill="#b6b8ac"><title>Keyboard shelf.010</title></path>
+<path d="M15.903,15.559 L16.397,15.559 L16.397,16.027 L15.903,16.027Z" fill="#b6b8ac"><title>Moulded shell.029</title></path>
+<path d="M15.902,15.558 L16.398,15.558 L16.398,16.028 L15.902,16.028Z" fill="#b6b8ac"><title>Contoured cushion.029</title></path>
+<path d="M15.912,15.440 L16.388,15.440 L16.388,15.592 L15.912,15.592Z" fill="#b6b8ac"><title>Tensioned weave.029</title></path>
+<path d="M15.773,16.089 L16.528,16.089 L16.528,16.559 L15.773,16.559Z" fill="#b6b8ac"><title>Lift base.011</title></path>
+<path d="M15.736,16.083 L16.563,16.083 L16.563,16.608 L15.736,16.608Z" fill="#b6b8ac"><title>Lift surface.011</title></path>
+<path d="M15.763,15.973 L16.537,15.973 L16.537,16.224 L15.763,16.224Z" fill="#b6b8ac"><title>Keyboard shelf.011</title></path>
+<path d="M13.603,17.373 L14.097,17.373 L14.097,17.841 L13.603,17.841Z" fill="#b6b8ac"><title>Moulded shell.030</title></path>
+<path d="M13.602,17.372 L14.098,17.372 L14.098,17.842 L13.602,17.842Z" fill="#b6b8ac"><title>Contoured cushion.030</title></path>
+<path d="M13.612,17.808 L14.088,17.808 L14.088,17.960 L13.612,17.960Z" fill="#b6b8ac"><title>Tensioned weave.030</title></path>
+<path d="M13.473,16.841 L14.227,16.841 L14.227,17.311 L13.473,17.311Z" fill="#b6b8ac"><title>Lift base.012</title></path>
+<path d="M13.437,16.792 L14.264,16.792 L14.264,17.318 L13.437,17.318Z" fill="#b6b8ac"><title>Lift surface.012</title></path>
+<path d="M13.463,17.177 L14.237,17.177 L14.237,17.427 L13.463,17.427Z" fill="#b6b8ac"><title>Keyboard shelf.012</title></path>
+<path d="M15.903,17.373 L16.397,17.373 L16.397,17.841 L15.903,17.841Z" fill="#b6b8ac"><title>Moulded shell.031</title></path>
+<path d="M15.902,17.372 L16.398,17.372 L16.398,17.842 L15.902,17.842Z" fill="#b6b8ac"><title>Contoured cushion.031</title></path>
+<path d="M15.912,17.808 L16.388,17.808 L16.388,17.960 L15.912,17.960Z" fill="#b6b8ac"><title>Tensioned weave.031</title></path>
+<path d="M15.773,16.841 L16.528,16.841 L16.528,17.311 L15.773,17.311Z" fill="#b6b8ac"><title>Lift base.013</title></path>
+<path d="M15.736,16.792 L16.563,16.792 L16.563,17.318 L15.736,17.318Z" fill="#b6b8ac"><title>Lift surface.013</title></path>
+<path d="M15.763,17.177 L16.537,17.177 L16.537,17.427 L15.763,17.427Z" fill="#b6b8ac"><title>Keyboard shelf.013</title></path>
+<path d="M15.932,17.248 L16.297,17.248 L16.297,17.378 L15.932,17.378Z" fill="#b6b8ac"><title>Keyboard.003</title></path>
+<path d="M15.373,16.045 L15.777,16.045 L15.777,16.575 L15.373,16.575Z" fill="#b6b8ac"><title>Pedestal.003</title></path>
+<path d="M15.393,16.060 L15.757,16.060 L15.757,16.560 L15.393,16.560Z" fill="#b6b8ac"><title>Recessed foot.003</title></path>
+<path d="M1.280,6.160 L3.620,6.160 L3.620,6.940 L1.280,6.940Z" fill="#ac8a6e"><title>Top.002</title></path>
+<path d="M1.648,6.936 L2.142,6.936 L2.142,7.404 L1.648,7.404Z" fill="#b6b8ac"><title>Moulded shell.032</title></path>
+<path d="M1.647,6.935 L2.143,6.935 L2.143,7.405 L1.647,7.405Z" fill="#b6b8ac"><title>Contoured cushion.032</title></path>
+<path d="M1.657,7.371 L2.133,7.371 L2.133,7.523 L1.657,7.523Z" fill="#b6b8ac"><title>Tensioned weave.032</title></path>
+<path d="M2.758,6.936 L3.252,6.936 L3.252,7.404 L2.758,7.404Z" fill="#b6b8ac"><title>Moulded shell.033</title></path>
+<path d="M2.757,6.935 L3.253,6.935 L3.253,7.405 L2.757,7.405Z" fill="#b6b8ac"><title>Contoured cushion.033</title></path>
+<path d="M2.767,7.371 L3.243,7.371 L3.243,7.523 L2.767,7.523Z" fill="#b6b8ac"><title>Tensioned weave.033</title></path>
+<path d="M6.950,6.160 L9.290,6.160 L9.290,6.940 L6.950,6.940Z" fill="#ac8a6e"><title>Top.003</title></path>
+<path d="M7.318,6.936 L7.812,6.936 L7.812,7.404 L7.318,7.404Z" fill="#b6b8ac"><title>Moulded shell.034</title></path>
+<path d="M7.317,6.935 L7.813,6.935 L7.813,7.405 L7.317,7.405Z" fill="#b6b8ac"><title>Contoured cushion.034</title></path>
+<path d="M7.327,7.371 L7.803,7.371 L7.803,7.523 L7.327,7.523Z" fill="#b6b8ac"><title>Tensioned weave.034</title></path>
+<path d="M8.428,6.936 L8.922,6.936 L8.922,7.404 L8.428,7.404Z" fill="#b6b8ac"><title>Moulded shell.035</title></path>
+<path d="M8.427,6.935 L8.923,6.935 L8.923,7.405 L8.427,7.405Z" fill="#b6b8ac"><title>Contoured cushion.035</title></path>
+<path d="M8.437,7.371 L8.913,7.371 L8.913,7.523 L8.437,7.523Z" fill="#b6b8ac"><title>Tensioned weave.035</title></path>
+<path d="M12.240,6.160 L14.580,6.160 L14.580,6.940 L12.240,6.940Z" fill="#ac8a6e"><title>Top.004</title></path>
+<path d="M12.608,6.936 L13.102,6.936 L13.102,7.404 L12.608,7.404Z" fill="#b6b8ac"><title>Moulded shell.036</title></path>
+<path d="M12.607,6.935 L13.103,6.935 L13.103,7.405 L12.607,7.405Z" fill="#b6b8ac"><title>Contoured cushion.036</title></path>
+<path d="M12.617,7.371 L13.093,7.371 L13.093,7.523 L12.617,7.523Z" fill="#b6b8ac"><title>Tensioned weave.036</title></path>
+<path d="M13.718,6.936 L14.212,6.936 L14.212,7.404 L13.718,7.404Z" fill="#b6b8ac"><title>Moulded shell.037</title></path>
+<path d="M13.717,6.935 L14.213,6.935 L14.213,7.405 L13.717,7.405Z" fill="#b6b8ac"><title>Contoured cushion.037</title></path>
+<path d="M13.727,7.371 L14.203,7.371 L14.203,7.523 L13.727,7.523Z" fill="#b6b8ac"><title>Tensioned weave.037</title></path>
+<path d="M1.630,0.988 L3.150,0.988 L3.150,1.692 L1.630,1.692Z" fill="#ac8a6e"><title>Work surface</title></path>
+<path d="M2.143,1.684 L2.637,1.684 L2.637,2.152 L2.143,2.152Z" fill="#b6b8ac"><title>Moulded shell.038</title></path>
+<path d="M2.142,1.683 L2.638,1.683 L2.638,2.153 L2.142,2.153Z" fill="#b6b8ac"><title>Contoured cushion.038</title></path>
+<path d="M2.152,2.119 L2.628,2.119 L2.628,2.271 L2.152,2.271Z" fill="#b6b8ac"><title>Tensioned weave.038</title></path>
+<path d="M5.850,1.118 L7.370,1.118 L7.370,1.822 L5.850,1.822Z" fill="#ac8a6e"><title>Work surface.001</title></path>
+<path d="M6.363,1.814 L6.857,1.814 L6.857,2.282 L6.363,2.282Z" fill="#b6b8ac"><title>Moulded shell.039</title></path>
+<path d="M6.362,1.813 L6.858,1.813 L6.858,2.283 L6.362,2.283Z" fill="#b6b8ac"><title>Contoured cushion.039</title></path>
+<path d="M6.372,2.249 L6.848,2.249 L6.848,2.401 L6.372,2.401Z" fill="#b6b8ac"><title>Tensioned weave.039</title></path>
+<path d="M34.668,0.490 L35.372,0.490 L35.372,2.010 L34.668,2.010Z" fill="#ac8a6e"><title>Work surface.002</title></path>
+<path d="M34.208,1.003 L34.676,1.003 L34.676,1.497 L34.208,1.497Z" fill="#b6b8ac"><title>Moulded shell.040</title></path>
+<path d="M34.207,1.002 L34.677,1.002 L34.677,1.498 L34.207,1.498Z" fill="#b6b8ac"><title>Contoured cushion.040</title></path>
+<path d="M34.089,1.012 L34.241,1.012 L34.241,1.488 L34.089,1.488Z" fill="#b6b8ac"><title>Tensioned weave.040</title></path>
+<path d="M34.668,2.920 L35.372,2.920 L35.372,4.440 L34.668,4.440Z" fill="#ac8a6e"><title>Work surface.003</title></path>
+<path d="M34.208,3.433 L34.676,3.433 L34.676,3.927 L34.208,3.927Z" fill="#b6b8ac"><title>Moulded shell.041</title></path>
+<path d="M34.207,3.432 L34.677,3.432 L34.677,3.928 L34.207,3.928Z" fill="#b6b8ac"><title>Contoured cushion.041</title></path>
+<path d="M34.089,3.442 L34.241,3.442 L34.241,3.918 L34.089,3.918Z" fill="#b6b8ac"><title>Tensioned weave.041</title></path>
+<path d="M34.668,5.338 L35.372,5.338 L35.372,6.858 L34.668,6.858Z" fill="#ac8a6e"><title>Work surface.004</title></path>
+<path d="M34.208,5.851 L34.676,5.851 L34.676,6.345 L34.208,6.345Z" fill="#b6b8ac"><title>Moulded shell.042</title></path>
+<path d="M34.207,5.850 L34.677,5.850 L34.677,6.346 L34.207,6.346Z" fill="#b6b8ac"><title>Contoured cushion.042</title></path>
+<path d="M34.089,5.860 L34.241,5.860 L34.241,6.336 L34.089,6.336Z" fill="#b6b8ac"><title>Tensioned weave.042</title></path>
+<path d="M47.478,5.140 L48.182,5.140 L48.182,6.660 L47.478,6.660Z" fill="#ac8a6e"><title>Work surface.005</title></path>
+<path d="M47.018,5.653 L47.486,5.653 L47.486,6.147 L47.018,6.147Z" fill="#b6b8ac"><title>Moulded shell.043</title></path>
+<path d="M47.017,5.652 L47.487,5.652 L47.487,6.148 L47.017,6.148Z" fill="#b6b8ac"><title>Contoured cushion.043</title></path>
+<path d="M46.899,5.662 L47.051,5.662 L47.051,6.138 L46.899,6.138Z" fill="#b6b8ac"><title>Tensioned weave.043</title></path>
+<path d="M47.478,7.550 L48.182,7.550 L48.182,9.070 L47.478,9.070Z" fill="#ac8a6e"><title>Work surface.006</title></path>
+<path d="M47.018,8.063 L47.486,8.063 L47.486,8.557 L47.018,8.557Z" fill="#b6b8ac"><title>Moulded shell.044</title></path>
+<path d="M47.017,8.062 L47.487,8.062 L47.487,8.558 L47.017,8.558Z" fill="#b6b8ac"><title>Contoured cushion.044</title></path>
+<path d="M46.899,8.072 L47.051,8.072 L47.051,8.548 L46.899,8.548Z" fill="#b6b8ac"><title>Tensioned weave.044</title></path>
+<path d="M2.702,9.098 L3.198,9.098 L3.198,9.568 L2.702,9.568Z" fill="#b6b8ac"><title>Contoured cushion.045</title></path>
+<path d="M2.703,9.099 L3.197,9.099 L3.197,9.567 L2.703,9.567Z" fill="#b6b8ac"><title>Moulded shell.045</title></path>
+<path d="M2.712,8.980 L3.188,8.980 L3.188,9.132 L2.712,9.132Z" fill="#b6b8ac"><title>Tensioned weave.045</title></path>
+<path d="M2.702,10.912 L3.198,10.912 L3.198,11.382 L2.702,11.382Z" fill="#b6b8ac"><title>Contoured cushion.046</title></path>
+<path d="M2.703,10.913 L3.197,10.913 L3.197,11.381 L2.703,11.381Z" fill="#b6b8ac"><title>Moulded shell.046</title></path>
+<path d="M2.712,11.348 L3.188,11.348 L3.188,11.500 L2.712,11.500Z" fill="#b6b8ac"><title>Tensioned weave.046</title></path>
+<path d="M6.702,9.098 L7.198,9.098 L7.198,9.568 L6.702,9.568Z" fill="#b6b8ac"><title>Contoured cushion.047</title></path>
+<path d="M6.703,9.099 L7.197,9.099 L7.197,9.567 L6.703,9.567Z" fill="#b6b8ac"><title>Moulded shell.047</title></path>
+<path d="M6.712,8.980 L7.188,8.980 L7.188,9.132 L6.712,9.132Z" fill="#b6b8ac"><title>Tensioned weave.047</title></path>
+<path d="M6.702,10.912 L7.198,10.912 L7.198,11.382 L6.702,11.382Z" fill="#b6b8ac"><title>Contoured cushion.048</title></path>
+<path d="M6.703,10.913 L7.197,10.913 L7.197,11.381 L6.703,11.381Z" fill="#b6b8ac"><title>Moulded shell.048</title></path>
+<path d="M6.712,11.348 L7.188,11.348 L7.188,11.500 L6.712,11.500Z" fill="#b6b8ac"><title>Tensioned weave.048</title></path>
+<path d="M10.732,9.098 L11.228,9.098 L11.228,9.568 L10.732,9.568Z" fill="#b6b8ac"><title>Contoured cushion.049</title></path>
+<path d="M10.733,9.099 L11.227,9.099 L11.227,9.567 L10.733,9.567Z" fill="#b6b8ac"><title>Moulded shell.049</title></path>
+<path d="M10.742,8.980 L11.218,8.980 L11.218,9.132 L10.742,9.132Z" fill="#b6b8ac"><title>Tensioned weave.049</title></path>
+<path d="M10.732,10.912 L11.228,10.912 L11.228,11.382 L10.732,11.382Z" fill="#b6b8ac"><title>Contoured cushion.050</title></path>
+<path d="M10.733,10.913 L11.227,10.913 L11.227,11.381 L10.733,11.381Z" fill="#b6b8ac"><title>Moulded shell.050</title></path>
+<path d="M10.742,11.348 L11.218,11.348 L11.218,11.500 L10.742,11.500Z" fill="#b6b8ac"><title>Tensioned weave.050</title></path>
+<path d="M14.752,9.098 L15.248,9.098 L15.248,9.568 L14.752,9.568Z" fill="#b6b8ac"><title>Contoured cushion.051</title></path>
+<path d="M14.753,9.099 L15.247,9.099 L15.247,9.567 L14.753,9.567Z" fill="#b6b8ac"><title>Moulded shell.051</title></path>
+<path d="M14.762,8.980 L15.238,8.980 L15.238,9.132 L14.762,9.132Z" fill="#b6b8ac"><title>Tensioned weave.051</title></path>
+<path d="M14.752,10.912 L15.248,10.912 L15.248,11.382 L14.752,11.382Z" fill="#b6b8ac"><title>Contoured cushion.052</title></path>
+<path d="M14.753,10.913 L15.247,10.913 L15.247,11.381 L14.753,11.381Z" fill="#b6b8ac"><title>Moulded shell.052</title></path>
+<path d="M14.762,11.348 L15.238,11.348 L15.238,11.500 L14.762,11.500Z" fill="#b6b8ac"><title>Tensioned weave.052</title></path>
+<path d="M2.692,15.558 L3.188,15.558 L3.188,16.028 L2.692,16.028Z" fill="#b6b8ac"><title>Contoured cushion.053</title></path>
+<path d="M2.693,15.559 L3.187,15.559 L3.187,16.027 L2.693,16.027Z" fill="#b6b8ac"><title>Moulded shell.053</title></path>
+<path d="M2.702,15.440 L3.178,15.440 L3.178,15.592 L2.702,15.592Z" fill="#b6b8ac"><title>Tensioned weave.053</title></path>
+<path d="M2.692,17.372 L3.188,17.372 L3.188,17.842 L2.692,17.842Z" fill="#b6b8ac"><title>Contoured cushion.054</title></path>
+<path d="M2.693,17.373 L3.187,17.373 L3.187,17.841 L2.693,17.841Z" fill="#b6b8ac"><title>Moulded shell.054</title></path>
+<path d="M2.702,17.808 L3.178,17.808 L3.178,17.960 L2.702,17.960Z" fill="#b6b8ac"><title>Tensioned weave.054</title></path>
+<path d="M6.702,15.558 L7.198,15.558 L7.198,16.028 L6.702,16.028Z" fill="#b6b8ac"><title>Contoured cushion.055</title></path>
+<path d="M6.703,15.559 L7.197,15.559 L7.197,16.027 L6.703,16.027Z" fill="#b6b8ac"><title>Moulded shell.055</title></path>
+<path d="M6.712,15.440 L7.188,15.440 L7.188,15.592 L6.712,15.592Z" fill="#b6b8ac"><title>Tensioned weave.055</title></path>
+<path d="M6.702,17.372 L7.198,17.372 L7.198,17.842 L6.702,17.842Z" fill="#b6b8ac"><title>Contoured cushion.056</title></path>
+<path d="M6.703,17.373 L7.197,17.373 L7.197,17.841 L6.703,17.841Z" fill="#b6b8ac"><title>Moulded shell.056</title></path>
+<path d="M6.712,17.808 L7.188,17.808 L7.188,17.960 L6.712,17.960Z" fill="#b6b8ac"><title>Tensioned weave.056</title></path>
+<path d="M10.732,15.558 L11.228,15.558 L11.228,16.028 L10.732,16.028Z" fill="#b6b8ac"><title>Contoured cushion.057</title></path>
+<path d="M10.733,15.559 L11.227,15.559 L11.227,16.027 L10.733,16.027Z" fill="#b6b8ac"><title>Moulded shell.057</title></path>
+<path d="M10.742,15.440 L11.218,15.440 L11.218,15.592 L10.742,15.592Z" fill="#b6b8ac"><title>Tensioned weave.057</title></path>
+<path d="M10.732,17.372 L11.228,17.372 L11.228,17.842 L10.732,17.842Z" fill="#b6b8ac"><title>Contoured cushion.058</title></path>
+<path d="M10.733,17.373 L11.227,17.373 L11.227,17.841 L10.733,17.841Z" fill="#b6b8ac"><title>Moulded shell.058</title></path>
+<path d="M10.742,17.808 L11.218,17.808 L11.218,17.960 L10.742,17.960Z" fill="#b6b8ac"><title>Tensioned weave.058</title></path>
+<path d="M14.752,15.558 L15.248,15.558 L15.248,16.028 L14.752,16.028Z" fill="#b6b8ac"><title>Contoured cushion.059</title></path>
+<path d="M14.753,15.559 L15.247,15.559 L15.247,16.027 L14.753,16.027Z" fill="#b6b8ac"><title>Moulded shell.059</title></path>
+<path d="M14.762,15.440 L15.238,15.440 L15.238,15.592 L14.762,15.592Z" fill="#b6b8ac"><title>Tensioned weave.059</title></path>
+<path d="M14.752,17.372 L15.248,17.372 L15.248,17.842 L14.752,17.842Z" fill="#b6b8ac"><title>Contoured cushion.060</title></path>
+<path d="M14.753,17.373 L15.247,17.373 L15.247,17.841 L14.753,17.841Z" fill="#b6b8ac"><title>Moulded shell.060</title></path>
+<path d="M14.762,17.808 L15.238,17.808 L15.238,17.960 L14.762,17.960Z" fill="#b6b8ac"><title>Tensioned weave.060</title></path>
+</g>
+<g id="09_Kitchen" inkscape:groupmode="layer" inkscape:label="09 Kitchen">
+<path d="M21.590,13.170 L22.460,13.170 L22.460,13.700 L21.590,13.700Z" fill="#b6b8ac"><title>Recessed plinth</title></path>
+<path d="M21.591,13.121 L22.459,13.121 L22.459,13.717 L21.591,13.717Z" fill="#b6b8ac"><title>Case.004</title></path>
+<path d="M22.460,13.170 L23.350,13.170 L23.350,13.700 L22.460,13.700Z" fill="#b6b8ac"><title>Recessed plinth.001</title></path>
+<path d="M22.461,13.121 L23.349,13.121 L23.349,13.717 L22.461,13.717Z" fill="#b6b8ac"><title>Case.005</title></path>
+<path d="M25.720,13.170 L26.440,13.170 L26.440,13.700 L25.720,13.700Z" fill="#b6b8ac"><title>Recessed plinth.002</title></path>
+<path d="M25.721,13.121 L26.439,13.121 L26.439,13.717 L25.721,13.717Z" fill="#b6b8ac"><title>Case.006</title></path>
+<path d="M23.350,13.105 L24.580,13.105 L24.580,13.715 L23.350,13.715Z" fill="#b6b8ac"><title>Sink base</title></path>
+<path d="M23.651,13.156 L23.821,13.156 L23.821,13.438 L23.651,13.438Z" fill="#b6b8ac"><title>Box</title></path>
+<path d="M24.587,13.096 L25.149,13.096 L25.149,13.710 L24.587,13.710Z" fill="#b6b8ac"><title>Dishwasher</title></path>
+<path d="M25.156,13.096 L25.718,13.096 L25.718,13.709 L25.156,13.709Z" fill="#b6b8ac"><title>Dishwasher.001</title></path>
+<path d="M21.590,13.046 L23.475,13.046 L23.475,13.716 L21.590,13.716Z" fill="#475352"><title>Granite</title></path>
+<path d="M24.445,13.046 L26.416,13.046 L26.416,13.716 L24.445,13.716Z" fill="#475352"><title>Granite.001</title></path>
+<path d="M21.735,13.207 L21.965,13.207 L21.965,13.601 L21.735,13.601Z" fill="#b6b8ac"><title>Base</title></path>
+<path d="M21.740,13.407 L21.960,13.407 L21.960,13.601 L21.740,13.601Z" fill="#b6b8ac"><title>Column</title></path>
+<path d="M21.731,13.201 L21.969,13.201 L21.969,13.606 L21.731,13.606Z" fill="#b6b8ac"><title>Polished hood</title></path>
+<path d="M22.106,13.319 L22.290,13.319 L22.290,13.503 L22.106,13.503Z" fill="#b6b8ac"><title>Jug</title></path>
+<path d="M23.472,13.147 L23.959,13.147 L23.959,13.592 L23.472,13.592Z" fill="#b6b8ac"><title>Bowl bottom</title></path>
+<path d="M23.960,13.147 L24.447,13.147 L24.447,13.592 L23.960,13.592Z" fill="#b6b8ac"><title>Bowl bottom.001</title></path>
+<path d="M24.531,13.210 L25.019,13.210 L25.019,13.609 L24.531,13.609Z" fill="#b6b8ac"><title>Base.001</title></path>
+<path d="M25.012,13.061 L25.026,13.202 L24.699,13.233 L24.685,13.092Z" fill="#b6b8ac"><title>Woven folds</title></path>
+<path d="M22.469,13.365 L22.693,13.365 L22.693,13.675 L22.469,13.675Z" fill="#b6b8ac"><title>Base.002</title></path>
+<path d="M22.712,13.365 L22.937,13.365 L22.937,13.675 L22.712,13.675Z" fill="#b6b8ac"><title>Base.003</title></path>
+<path d="M22.957,13.365 L23.181,13.365 L23.181,13.675 L22.957,13.675Z" fill="#b6b8ac"><title>Base.004</title></path>
+<path d="M25.549,13.217 L26.219,13.217 L26.219,13.419 L25.549,13.419Z" fill="#b6b8ac"><title>Base.005</title></path>
+<path d="M25.549,13.412 L26.219,13.412 L26.219,13.614 L25.549,13.614Z" fill="#b6b8ac"><title>Base.006</title></path>
+<path d="M26.540,13.036 L27.070,13.036 L27.070,13.716 L26.540,13.716Z" fill="#b6b8ac"><title>Recessed plinth.003</title></path>
+<path d="M26.491,13.037 L27.087,13.037 L27.087,13.715 L26.491,13.715Z" fill="#b6b8ac"><title>Case.007</title></path>
+<path d="M26.540,12.270 L27.070,12.270 L27.070,13.030 L26.540,13.030Z" fill="#b6b8ac"><title>Recessed plinth.004</title></path>
+<path d="M26.491,12.271 L27.087,12.271 L27.087,13.029 L26.491,13.029Z" fill="#b6b8ac"><title>Case.008</title></path>
+<path d="M26.540,11.606 L27.070,11.606 L27.070,12.266 L26.540,12.266Z" fill="#b6b8ac"><title>Recessed plinth.005</title></path>
+<path d="M27.087,11.607 L27.087,12.265 L26.491,12.265 L26.491,11.607Z" fill="#b6b8ac"><title>Case.009</title></path>
+<path d="M26.416,11.599 L27.086,11.599 L27.086,13.717 L26.416,13.717Z" fill="#475352"><title>Counter</title></path>
+<path d="M27.089,11.945 L27.089,13.655 L26.757,13.655 L26.757,11.945Z" fill="#b6b8ac"><title>Folded stainless shelf</title></path>
+<path d="M27.089,11.945 L27.089,13.655 L26.757,13.655 L26.757,11.945Z" fill="#b6b8ac"><title>Folded stainless shelf.001</title></path>
+<path d="M27.089,11.945 L27.089,13.655 L26.757,13.655 L26.757,11.945Z" fill="#b6b8ac"><title>Folded stainless shelf.002</title></path>
+<path d="M26.574,12.217 L26.971,12.217 L26.971,12.709 L26.574,12.709Z" fill="#b6b8ac"><title>Body</title></path>
+<path d="M26.650,11.686 L26.864,11.686 L26.864,11.904 L26.650,11.904Z" fill="#b6b8ac"><title>Jug.001</title></path>
+<path d="M26.306,10.184 L27.042,10.184 L27.042,11.567 L26.306,11.567Z" fill="#b6b8ac"><title>Case.010</title></path>
+<path d="M26.290,9.382 L27.048,9.382 L27.048,10.141 L26.290,10.141Z" fill="#b6b8ac"><title>Base.007</title></path>
+<path d="M26.290,9.382 L27.048,9.382 L27.048,10.141 L26.290,10.141Z" fill="#b6b8ac"><title>Head</title></path>
+<path d="M26.345,9.422 L26.964,9.422 L26.964,10.102 L26.345,10.102Z" fill="#b6b8ac"><title>Shelf</title></path>
+<path d="M26.345,9.422 L26.964,9.422 L26.964,10.102 L26.345,10.102Z" fill="#b6b8ac"><title>Shelf.001</title></path>
+<path d="M26.345,9.422 L26.964,9.422 L26.964,10.102 L26.345,10.102Z" fill="#b6b8ac"><title>Shelf.002</title></path>
+<path d="M26.345,9.422 L26.964,9.422 L26.964,10.102 L26.345,10.102Z" fill="#b6b8ac"><title>Shelf.003</title></path>
+<path d="M26.345,9.422 L26.964,9.422 L26.964,10.102 L26.345,10.102Z" fill="#b6b8ac"><title>Shelf.004</title></path>
+<path d="M21.840,10.340 L25.120,10.340 L25.120,11.480 L21.840,11.480Z" fill="#475352"><title>Quartz</title></path>
+<path d="M21.885,10.669 L25.075,10.669 L25.075,11.411 L21.885,11.411Z" fill="#b6b8ac"><title>Toe kick</title></path>
+<path d="M21.885,10.649 L25.075,10.649 L25.075,11.433 L21.885,11.433Z" fill="#b6b8ac"><title>Case.013</title></path>
+<path d="M22.218,9.934 L22.717,9.955 L22.696,10.454 L22.197,10.433Z" fill="#b6b8ac"><title>Seat pan</title></path>
+<path d="M22.228,9.945 L22.706,9.965 L22.686,10.443 L22.208,10.423Z" fill="#55544e"><title>Leather cushion</title></path>
+<path d="M22.195,9.909 L22.742,9.932 L22.724,10.354 L22.177,10.331Z" fill="#55544e"><title>Curved backrest</title></path>
+<path d="M23.718,9.933 L23.741,10.432 L23.242,10.455 L23.219,9.956Z" fill="#b6b8ac"><title>Seat pan.001</title></path>
+<path d="M23.708,9.944 L23.730,10.422 L23.252,10.444 L23.230,9.966Z" fill="#55544e"><title>Leather cushion.001</title></path>
+<path d="M23.741,9.908 L23.760,10.330 L23.213,10.355 L23.194,9.933Z" fill="#55544e"><title>Curved backrest.001</title></path>
+<path d="M24.259,9.938 L24.759,9.950 L24.747,10.450 L24.247,10.438Z" fill="#b6b8ac"><title>Seat pan.002</title></path>
+<path d="M24.270,9.950 L24.747,9.961 L24.736,10.438 L24.259,10.427Z" fill="#55544e"><title>Leather cushion.002</title></path>
+<path d="M24.235,9.914 L24.783,9.926 L24.773,10.349 L24.226,10.336Z" fill="#55544e"><title>Curved backrest.002</title></path>
+<path d="M20.479,16.212 L21.383,16.212 L21.383,18.764 L20.479,18.764Z" fill="#d8b986"><title>Butcher block</title></path>
+<path d="M20.542,17.470 L21.229,17.470 L21.229,17.934 L20.542,17.934Z" fill="#b6b8ac"><title>Frame.048</title></path>
+<path d="M20.542,17.952 L21.229,17.952 L21.229,18.416 L20.542,18.416Z" fill="#b6b8ac"><title>Frame.049</title></path>
+<path d="M20.755,18.802 L21.372,18.802 L21.372,19.483 L20.755,19.483Z" fill="#b6b8ac"><title>Cabinet.006</title></path>
+<path d="M20.853,16.361 L21.267,16.361 L21.267,16.764 L20.853,16.764Z" fill="#b6b8ac"><title>Plinth</title></path>
+<path d="M20.853,16.361 L21.267,16.361 L21.267,16.764 L20.853,16.764Z" fill="#b6b8ac"><title>Top rail</title></path>
+<path d="M20.869,16.378 L21.250,16.378 L21.250,16.747 L20.869,16.747Z" fill="#b6b8ac"><title>Lid.003</title></path>
+<path d="M20.907,16.404 L21.212,16.404 L21.212,16.722 L20.907,16.722Z" fill="#b6b8ac"><title>Bed carrier</title></path>
+<path d="M20.916,16.375 L21.210,16.375 L21.210,16.751 L20.916,16.751Z" fill="#b6b8ac"><title>Drive housing</title></path>
+<path d="M20.925,16.375 L21.209,16.375 L21.209,16.751 L20.925,16.751Z" fill="#b6b8ac"><title>Lid.004</title></path>
+<path d="M20.869,16.927 L21.223,16.927 L21.223,17.425 L20.869,17.425Z" fill="#b6b8ac"><title>Lower tray</title></path>
+<path d="M20.865,16.926 L21.226,16.926 L21.226,17.427 L20.865,17.427Z" fill="#b6b8ac"><title>Casing</title></path>
+<path d="M20.866,16.926 L21.226,16.926 L21.226,17.427 L20.866,17.427Z" fill="#b6b8ac"><title>Scanner bed</title></path>
+<path d="M20.886,16.963 L21.196,16.963 L21.196,17.403 L20.886,17.403Z" fill="#b6b8ac"><title>Cover</title></path>
+<path d="M20.933,16.977 L21.175,16.977 L21.175,17.393 L20.933,17.393Z" fill="#b6b8ac"><title>Upper tray</title></path>
+<path d="M20.835,18.254 L20.886,18.615 L20.641,18.650 L20.590,18.289Z" fill="#b6b8ac"><title>Closed laptop</title></path>
+<path d="M20.835,18.254 L20.886,18.615 L20.641,18.650 L20.590,18.289Z" fill="#b6b8ac"><title>Lid.005</title></path>
+<path d="M20.944,17.639 L21.205,17.639 L21.205,17.992 L20.944,17.992Z" fill="#b6b8ac"><title>Base.008</title></path>
+<path d="M20.944,17.639 L21.205,17.639 L21.205,17.992 L20.944,17.992Z" fill="#b6b8ac"><title>Base.009</title></path>
+<path d="M20.944,17.639 L21.205,17.639 L21.205,17.992 L20.944,17.992Z" fill="#b6b8ac"><title>Base.010</title></path>
+<path d="M20.797,16.487 L21.261,16.487 L21.261,16.954 L20.797,16.954Z" fill="#b6b8ac"><title>Base.011</title></path>
+<path d="M20.871,15.175 L21.508,15.175 L21.508,15.845 L20.871,15.845Z" fill="#b6b8ac"><title>Keg cooler</title></path>
+<path d="M20.853,15.168 L21.526,15.168 L21.526,15.852 L20.853,15.852Z" fill="#b6b8ac"><title>Counter.001</title></path>
+</g>
+<g id="10_Salon" inkscape:groupmode="layer" inkscape:label="10 Salon">
+<path d="M28.480,0.600 L32.320,0.600 L32.320,5.280 L28.480,5.280Z" fill="#d9a598"><title>Tabriz carpet</title></path>
+<path d="M27.955,1.940 L28.825,1.940 L28.825,4.100 L27.955,4.100Z" fill="#924032"><title>Seat rail</title></path>
+<path d="M27.970,1.955 L28.810,1.955 L28.810,4.085 L27.970,4.085Z" fill="#8b4937"><title>Shadow reveal</title></path>
+<path d="M27.939,1.940 L28.105,1.940 L28.105,4.100 L27.939,4.100Z" fill="#924032"><title>Back shell</title></path>
+<path d="M28.037,2.040 L28.212,2.040 L28.212,3.999 L28.037,3.999Z" fill="#924032"><title>Diamond tufting</title></path>
+<path d="M28.012,1.939 L28.829,1.939 L28.829,2.084 L28.012,2.084Z" fill="#924032"><title>Padded arm</title></path>
+<path d="M28.149,2.072 L28.845,2.072 L28.845,3.036 L28.149,3.036Z" fill="#924032"><title>Velvet seat</title></path>
+<path d="M28.193,2.092 L28.803,2.092 L28.803,2.312 L28.193,2.312Z" fill="#924032"><title>Bolster</title></path>
+<path d="M28.012,3.955 L28.829,3.955 L28.829,4.100 L28.012,4.100Z" fill="#924032"><title>Padded arm.001</title></path>
+<path d="M28.149,3.004 L28.845,3.004 L28.845,3.968 L28.149,3.968Z" fill="#924032"><title>Velvet seat.001</title></path>
+<path d="M28.193,3.728 L28.803,3.728 L28.803,3.948 L28.193,3.948Z" fill="#924032"><title>Bolster.001</title></path>
+<path d="M31.233,0.387 L31.258,1.212 L31.035,1.218 L31.010,0.393Z" fill="#626261"><title>Folded arm</title></path>
+<path d="M31.169,0.511 L31.193,1.326 L30.355,1.351 L30.330,0.536Z" fill="#626261"><title>Down seat</title></path>
+<path d="M31.122,0.356 L31.133,0.711 L30.328,0.736 L30.318,0.380Z" fill="#626261"><title>Slouched back</title></path>
+<path d="M29.744,0.431 L29.769,1.256 L29.545,1.263 L29.521,0.438Z" fill="#626261"><title>Folded arm.001</title></path>
+<path d="M30.429,0.533 L30.454,1.348 L29.615,1.374 L29.590,0.558Z" fill="#626261"><title>Down seat.001</title></path>
+<path d="M30.435,0.376 L30.445,0.732 L29.640,0.756 L29.630,0.401Z" fill="#626261"><title>Slouched back.001</title></path>
+<path d="M31.147,0.439 L31.170,1.205 L29.633,1.251 L29.610,0.485Z" fill="#ac8a6e"><title>Slat base</title></path>
+<path d="M31.847,4.179 L31.854,4.185 L32.316,4.616 L31.846,5.120 L31.839,5.113 L31.384,4.689 L31.377,4.682Z" fill="#dfceb1"><title>Saddle</title></path>
+<path d="M31.846,4.104 L32.341,4.566 L31.798,5.149 L31.303,4.687Z" fill="#c0823b"><title>Aniline leather seat</title></path>
+<path d="M32.184,4.456 L32.348,4.609 L31.842,5.152 L31.677,4.999Z" fill="#c0823b"><title>Lumbar roll</title></path>
+<path d="M32.265,4.509 L32.452,4.683 L31.923,5.250 L31.736,5.076Z" fill="#c0823b"><title>Head roll</title></path>
+<path d="M31.857,0.952 L32.377,1.404 L32.371,1.412 L31.956,1.889 L31.436,1.437 L31.443,1.429Z" fill="#dfceb1"><title>Saddle.001</title></path>
+<path d="M31.807,0.929 L32.407,1.452 L31.963,1.963 L31.362,1.441Z" fill="#c0823b"><title>Aniline leather seat.001</title></path>
+<path d="M31.849,0.921 L32.410,1.408 L32.262,1.578 L31.702,1.091Z" fill="#c0823b"><title>Lumbar roll.001</title></path>
+<path d="M31.919,0.815 L32.505,1.323 L32.337,1.516 L31.752,1.007Z" fill="#c0823b"><title>Head roll.001</title></path>
+<path d="M30.075,2.713 L30.665,2.713 L30.665,3.307 L30.075,3.307Z" fill="#dfceb1"><title>Recessed plinth.006</title></path>
+<path d="M30.011,2.649 L30.729,2.649 L30.729,3.370 L30.011,3.370Z" fill="#ac8a6e"><title>Veneered pedestal</title></path>
+<path d="M30.036,2.675 L30.705,2.675 L30.705,3.344 L30.036,3.344Z" fill="#dfceb1"><title>Undercut</title></path>
+<path d="M29.816,2.450 L30.924,2.450 L30.924,3.569 L29.816,3.569Z" fill="#ac8a6e"><title>Chamfered top</title></path>
+<path d="M28.449,4.353 L28.795,4.353 L28.795,4.699 L28.449,4.699Z" fill="#dfceb1"><title>Cast base</title></path>
+<path d="M28.405,4.309 L28.839,4.309 L28.839,4.743 L28.405,4.743Z" fill="#dfceb1"><title>Gallery top</title></path>
+<path d="M31.766,0.388 L32.094,0.388 L32.094,0.716 L31.766,0.716Z" fill="#dfceb1"><title>Disc foot</title></path>
+<path d="M31.751,0.373 L32.109,0.373 L32.109,0.731 L31.751,0.731Z" fill="#dfceb1"><title>Linen shade</title></path>
+<path d="M31.749,0.371 L32.111,0.371 L32.111,0.733 L31.749,0.733Z" fill="#f7f4ee"><title>Binding</title></path>
+<path d="M31.749,0.371 L32.111,0.371 L32.111,0.733 L31.749,0.733Z" fill="#f7f4ee"><title>Binding.001</title></path>
+<path d="M25.621,2.652 L26.559,2.652 L26.559,4.490 L25.621,4.490Z" fill="#d8b986"><title>Block top</title></path>
+<path d="M26.621,2.730 L27.007,2.735 L26.987,4.430 L26.601,4.425Z" fill="#d8b986"><title>Maple seat</title></path>
+<path d="M25.559,2.712 L25.579,4.407 L25.193,4.412 L25.173,2.717Z" fill="#d8b986"><title>Maple seat.001</title></path>
+<path d="M25.621,0.810 L26.559,0.810 L26.559,2.648 L25.621,2.648Z" fill="#d8b986"><title>Block top.001</title></path>
+<path d="M26.987,0.888 L27.007,2.583 L26.621,2.588 L26.601,0.893Z" fill="#d8b986"><title>Maple seat.002</title></path>
+<path d="M25.193,0.870 L25.579,0.875 L25.559,2.570 L25.173,2.565Z" fill="#d8b986"><title>Maple seat.003</title></path>
+<path d="M25.858,0.754 L26.319,0.754 L26.319,4.546 L25.858,4.546Z" fill="#8b4937"><title>Burgundy runner</title></path>
+<path d="M25.909,2.462 L26.283,2.462 L26.283,2.818 L25.909,2.818Z" fill="#dfceb1"><title>Olive leaves</title></path>
+<path d="M25.950,2.482 L26.256,2.482 L26.256,2.832 L25.950,2.832Z" fill="#f7f4ee"><title>Porcelain petals</title></path>
+<path d="M22.752,0.652 L23.768,0.652 L23.768,4.647 L22.752,4.647Z" fill="#ac8a6e"><title>Dining top</title></path>
+<path d="M23.740,3.615 L24.118,3.630 L24.102,4.021 L23.725,4.006Z" fill="#dfceb1"><title>Seat pan.003</title></path>
+<path d="M23.690,3.556 L24.172,3.575 L24.152,4.080 L23.670,4.061Z" fill="#b56358"><title>Upholstered seat</title></path>
+<path d="M23.916,3.540 L24.222,3.552 L24.200,4.107 L23.894,4.095Z" fill="#b56358"><title>Curved velvet back</title></path>
+<path d="M23.742,2.842 L24.120,2.858 L24.103,3.248 L23.726,3.232Z" fill="#dfceb1"><title>Seat pan.004</title></path>
+<path d="M23.693,2.782 L24.174,2.802 L24.152,3.308 L23.671,3.287Z" fill="#b56358"><title>Upholstered seat.001</title></path>
+<path d="M23.918,2.767 L24.224,2.780 L24.201,3.335 L23.895,3.322Z" fill="#b56358"><title>Curved velvet back.001</title></path>
+<path d="M23.717,2.068 L24.095,2.071 L24.092,2.462 L23.714,2.459Z" fill="#dfceb1"><title>Seat pan.005</title></path>
+<path d="M23.665,2.010 L24.147,2.014 L24.143,2.519 L23.662,2.516Z" fill="#b56358"><title>Upholstered seat.002</title></path>
+<path d="M23.890,1.987 L24.196,1.989 L24.193,2.545 L23.886,2.543Z" fill="#b56358"><title>Curved velvet back.002</title></path>
+<path d="M24.065,1.295 L24.079,1.686 L23.701,1.699 L23.687,1.308Z" fill="#dfceb1"><title>Seat pan.006</title></path>
+<path d="M24.114,1.236 L24.132,1.741 L23.651,1.758 L23.633,1.253Z" fill="#b56358"><title>Upholstered seat.003</title></path>
+<path d="M24.163,1.209 L24.183,1.764 L23.876,1.775 L23.857,1.220Z" fill="#b56358"><title>Curved velvet back.003</title></path>
+<path d="M22.822,3.614 L22.840,4.005 L22.462,4.022 L22.444,3.631Z" fill="#dfceb1"><title>Seat pan.007</title></path>
+<path d="M22.871,3.555 L22.894,4.060 L22.413,4.082 L22.390,3.576Z" fill="#b56358"><title>Upholstered seat.004</title></path>
+<path d="M22.646,3.540 L22.671,4.095 L22.365,4.109 L22.340,3.553Z" fill="#b56358"><title>Curved velvet back.004</title></path>
+<path d="M22.812,2.847 L22.817,3.238 L22.439,3.243 L22.434,2.852Z" fill="#dfceb1"><title>Seat pan.008</title></path>
+<path d="M22.863,2.789 L22.870,3.295 L22.389,3.301 L22.382,2.795Z" fill="#b56358"><title>Upholstered seat.005</title></path>
+<path d="M22.638,2.767 L22.646,3.323 L22.339,3.327 L22.332,2.771Z" fill="#b56358"><title>Curved velvet back.005</title></path>
+<path d="M22.420,2.064 L22.798,2.075 L22.786,2.466 L22.408,2.455Z" fill="#dfceb1"><title>Seat pan.009</title></path>
+<path d="M22.371,2.005 L22.852,2.020 L22.836,2.525 L22.355,2.510Z" fill="#b56358"><title>Upholstered seat.006</title></path>
+<path d="M22.322,1.978 L22.628,1.988 L22.611,2.543 L22.305,2.534Z" fill="#b56358"><title>Curved velvet back.006</title></path>
+<path d="M22.416,1.293 L22.793,1.310 L22.775,1.701 L22.397,1.684Z" fill="#dfceb1"><title>Seat pan.010</title></path>
+<path d="M22.367,1.233 L22.848,1.256 L22.824,1.761 L22.343,1.739Z" fill="#b56358"><title>Upholstered seat.007</title></path>
+<path d="M22.318,1.206 L22.624,1.220 L22.599,1.775 L22.293,1.761Z" fill="#b56358"><title>Curved velvet back.007</title></path>
+<path d="M23.086,0.597 L23.433,0.597 L23.433,4.705 L23.086,4.705Z" fill="#8b4937"><title>Burgundy runner.001</title></path>
+<path d="M23.126,2.447 L23.417,2.447 L23.417,2.787 L23.126,2.787Z" fill="#dfceb1"><title>Olive leaves.002</title></path>
+<path d="M23.144,2.434 L23.434,2.434 L23.434,2.815 L23.144,2.815Z" fill="#f7f4ee"><title>Porcelain petals.002</title></path>
+<path d="M32.293,0.175 L32.914,0.226 L32.903,0.361 L32.282,0.310Z" fill="#dfceb1"><title>Obsidian surround</title></path>
+<path d="M32.292,0.222 L32.907,0.273 L32.884,0.549 L32.270,0.498Z" fill="#dfceb1"><title>Tray</title></path>
+<path d="M32.320,0.248 L32.876,0.293 L32.856,0.530 L32.300,0.484Z" fill="#ac8a6e"><title>Inset</title></path>
+<path d="M32.296,0.225 L32.903,0.275 L32.888,0.454 L32.281,0.405Z" fill="#dfceb1"><title>Hood</title></path>
+</g>
+<g id="11_Tea_lounge" inkscape:groupmode="layer" inkscape:label="11 Tea lounge">
+<path d="M43.875,15.795 L47.925,15.795 L47.925,19.405 L43.875,19.405Z" fill="#d9a598"><title>Woven medallion rug</title></path>
+<path d="M45.188,16.974 L46.616,16.974 L46.616,18.254 L45.188,18.254Z" fill="#ac8a6e"><title>Veneered top</title></path>
+<path d="M45.758,17.455 L46.148,17.535 L46.088,17.827 L45.698,17.747Z" fill="#d8b986"><title>Tea tray</title></path>
+<path d="M44.580,19.867 L46.313,19.867 L46.313,20.333 L44.580,20.333Z" fill="#dfceb1"><title>Top</title></path>
+<path d="M44.583,19.872 L46.311,19.872 L46.311,20.328 L44.583,20.328Z" fill="#dfceb1"><title>Lower shelf</title></path>
+<path d="M44.818,20.063 L46.076,20.063 L46.076,20.217 L44.818,20.217Z" fill="#ac8a6e"><title>Display riser</title></path>
+<path d="M46.431,19.931 L46.789,19.931 L46.789,20.289 L46.431,20.289Z" fill="#dfceb1"><title>Drum shade</title></path>
+<path d="M46.429,19.929 L46.791,19.929 L46.791,20.291 L46.429,20.291Z" fill="#fffdf5"><title>Fabric rim</title></path>
+<path d="M46.429,19.929 L46.791,19.929 L46.791,20.291 L46.429,20.291Z" fill="#fffdf5"><title>Fabric rim.001</title></path>
+<path d="M48.291,17.951 L48.649,17.951 L48.649,18.309 L48.291,18.309Z" fill="#dfceb1"><title>Drum shade.001</title></path>
+<path d="M48.289,17.949 L48.651,17.949 L48.651,18.311 L48.289,18.311Z" fill="#fffdf5"><title>Fabric rim.002</title></path>
+<path d="M48.289,17.949 L48.651,17.949 L48.651,18.311 L48.289,18.311Z" fill="#fffdf5"><title>Fabric rim.003</title></path>
+<path d="M44.343,15.381 L45.129,16.127 L44.420,16.874 L43.634,16.128Z" fill="#55544e"><title>Creased black leather</title></path>
+<path d="M44.395,15.708 L44.636,15.936 L44.210,16.385 L43.969,16.157Z" fill="#fffdf5"><title>Linen cushion</title></path>
+<path d="M44.498,16.018 L44.556,16.087 L44.610,16.152 L44.668,16.221 L44.376,16.464 L44.206,16.260Z" fill="#a3584f"><title>Pleated velvet</title></path>
+<path d="M47.484,15.468 L48.182,16.225 L47.386,16.960 L46.688,16.203Z" fill="#55544e"><title>Creased black leather.001</title></path>
+<path d="M47.433,16.006 L47.712,16.264 L47.535,16.456 L47.485,16.510 L47.206,16.253 L47.383,16.060Z" fill="#a3584f"><title>Pleated velvet.001</title></path>
+<path d="M43.541,18.435 L44.103,18.891 L43.675,19.419 L43.113,18.963Z" fill="#55544e"><title>Chair rail</title></path>
+<path d="M43.609,18.435 L44.089,18.824 L43.684,19.324 L43.204,18.935Z" fill="#55544e"><title>Seat</title></path>
+<path d="M43.220,18.784 L43.829,19.277 L43.673,19.469 L43.065,18.976Z" fill="#55544e"><title>Back.001</title></path>
+<path d="M47.589,18.616 L47.988,19.167 L47.401,19.592 L47.002,19.041Z" fill="#55544e"><title>Chair rail.001</title></path>
+<path d="M47.520,18.613 L47.898,19.134 L47.398,19.496 L47.020,18.975Z" fill="#55544e"><title>Seat.001</title></path>
+<path d="M47.891,18.982 L48.035,19.182 L47.401,19.641 L47.256,19.442Z" fill="#55544e"><title>Back.002</title></path>
+<path d="M44.586,16.947 L44.685,17.492 L44.128,17.593 L44.029,17.048Z" fill="#fffdf5"><title>Ivory cotton channels</title></path>
+<path d="M44.041,17.713 L44.592,17.841 L44.467,18.381 L43.916,18.253Z" fill="#fffdf5"><title>Ivory cotton channels.001</title></path>
+<path d="M44.930,18.484 L45.125,19.003 L44.596,19.202 L44.401,18.683Z" fill="#fffdf5"><title>Ivory cotton channels.002</title></path>
+<path d="M45.290,18.471 L45.848,18.565 L45.756,19.111 L45.198,19.017Z" fill="#fffdf5"><title>Ivory cotton channels.003</title></path>
+<path d="M46.100,18.419 L46.636,18.601 L46.458,19.125 L45.922,18.943Z" fill="#fffdf5"><title>Ivory cotton channels.004</title></path>
+<path d="M47.589,17.871 L47.768,18.395 L47.233,18.579 L47.054,18.055Z" fill="#fffdf5"><title>Ivory cotton channels.005</title></path>
+<path d="M47.210,17.029 L47.772,17.092 L47.710,17.643 L47.148,17.580Z" fill="#fffdf5"><title>Ivory cotton channels.006</title></path>
+<path d="M46.545,16.002 L46.699,16.534 L46.155,16.690 L46.001,16.158Z" fill="#fffdf5"><title>Ivory cotton channels.007</title></path>
+<path d="M45.208,15.807 L45.770,15.880 L45.698,16.429 L45.136,16.356Z" fill="#fffdf5"><title>Ivory cotton channels.008</title></path>
+<path d="M43.721,16.837 L44.101,16.837 L44.101,17.215 L43.721,17.215Z" fill="#a3584f"><title>Pleated velvet.002</title></path>
+<path d="M43.662,17.498 L43.893,17.801 L43.592,18.030 L43.361,17.727Z" fill="#a3584f"><title>Pleated velvet.003</title></path>
+<path d="M44.149,17.830 L44.514,17.930 L44.413,18.296 L44.048,18.196Z" fill="#a3584f"><title>Pleated velvet.004</title></path>
+<path d="M46.854,18.832 L46.995,19.183 L46.642,19.324 L46.501,18.973Z" fill="#a3584f"><title>Pleated velvet.005</title></path>
+<path d="M46.104,15.820 L46.430,16.015 L46.236,16.340 L45.910,16.145Z" fill="#a3584f"><title>Pleated velvet.006</title></path>
+<path d="M45.058,16.624 L45.100,17.002 L44.724,17.044 L44.682,16.666Z" fill="#a3584f"><title>Pleated velvet.007</title></path>
+<path d="M47.613,17.544 L47.874,17.817 L47.599,18.080 L47.338,17.807Z" fill="#a3584f"><title>Pleated velvet.008</title></path>
+</g>
+<g id="12_Events" inkscape:groupmode="layer" inkscape:label="12 Events">
+<path d="M38.692,19.839 L39.048,19.839 L39.048,20.195 L38.692,20.195Z" fill="#dfceb1"><title>Base.012</title></path>
+<path d="M38.689,19.836 L39.051,19.836 L39.051,20.198 L38.689,20.198Z" fill="#dfceb1"><title>Shade</title></path>
+<path d="M34.492,19.852 L34.848,19.852 L34.848,20.208 L34.492,20.208Z" fill="#dfceb1"><title>Base.013</title></path>
+<path d="M34.489,19.849 L34.851,19.849 L34.851,20.211 L34.489,20.211Z" fill="#dfceb1"><title>Shade.001</title></path>
+<path d="M37.822,10.332 L38.738,10.332 L38.738,11.248 L37.822,11.248Z" fill="#fffdf5"><title>Pleated linen</title></path>
+<path d="M37.869,10.379 L38.691,10.379 L38.691,11.201 L37.869,11.201Z" fill="#fffdf5"><title>Round top</title></path>
+<path d="M40.682,10.912 L41.598,10.912 L41.598,11.828 L40.682,11.828Z" fill="#a3584f"><title>Pleated linen.001</title></path>
+<path d="M40.729,10.959 L41.551,10.959 L41.551,11.781 L40.729,11.781Z" fill="#a3584f"><title>Round top.001</title></path>
+<path d="M44.222,10.382 L45.138,10.382 L45.138,11.298 L44.222,11.298Z" fill="#a3584f"><title>Pleated linen.002</title></path>
+<path d="M44.269,10.429 L45.091,10.429 L45.091,11.251 L44.269,11.251Z" fill="#a3584f"><title>Round top.002</title></path>
+<path d="M34.532,10.582 L35.448,10.582 L35.448,11.498 L34.532,11.498Z" fill="#fffdf5"><title>Pleated linen.003</title></path>
+<path d="M34.579,10.629 L35.401,10.629 L35.401,11.451 L34.579,11.451Z" fill="#fffdf5"><title>Round top.003</title></path>
+<path d="M38.300,15.555 L40.520,15.555 L40.520,16.065 L38.300,16.065Z" fill="#d8b986"><title>Timber top</title></path>
+<path d="M47.764,10.382 L48.556,10.382 L48.556,13.292 L47.764,13.292Z" fill="#ac8a6e"><title>Timber top.001</title></path>
+<path d="M46.915,10.786 L47.365,10.786 L47.365,12.886 L46.915,12.886Z" fill="#d8b986"><title>Timber top.002</title></path>
+<path d="M39.234,10.144 L41.086,10.144 L41.086,10.776 L39.234,10.776Z" fill="#a3584f"><title>Cloth</title></path>
+<path d="M39.215,10.119 L41.105,10.119 L41.105,10.801 L39.215,10.801Z" fill="#a3584f"><title>Top.001</title></path>
+</g>
+<g id="13_Planting" inkscape:groupmode="layer" inkscape:label="13 Planting">
+<circle cx="28.139999389648438" cy="0.6899999976158142" r=".285" fill="#80967d"/>
+<circle cx="21.15999984741211" cy="2.5899999141693115" r=".285" fill="#80967d"/>
+<circle cx="19.378000259399414" cy="7.074999809265137" r=".285" fill="#80967d"/>
+<circle cx="20.959999084472656" cy="12.930000305175781" r=".285" fill="#80967d"/>
+<circle cx="15.65999984741211" cy="13.420000076293945" r=".285" fill="#80967d"/>
+<circle cx="32.31999969482422" cy="7.559999942779541" r=".285" fill="#80967d"/>
+<circle cx="43.599998474121094" cy="19.950000762939453" r=".285" fill="#80967d"/>
+<circle cx="47.70000076293945" cy="19.950000762939453" r=".285" fill="#80967d"/>
+<circle cx="48.369998931884766" cy="17.229999542236328" r=".285" fill="#80967d"/>
+<circle cx="44.02000045776367" cy="10.180000305175781" r=".285" fill="#80967d"/>
+<circle cx="35.93000030517578" cy="9.170000076293945" r=".285" fill="#80967d"/>
+<circle cx="0.8199999928474426" cy="17.540000915527344" r=".285" fill="#80967d"/>
+<circle cx="28.389999389648438" cy="6.316999912261963" r=".285" fill="#80967d"/>
+</g>
+<g id="17_Plan_splines" inkscape:groupmode="layer" inkscape:label="17 Plan splines">
+<path d="M0.000,20.450 L0.000,0.000" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M0.000,0.000 L49.000,0.000" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M49.000,0.000 L49.000,20.450" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M21.550,20.450 L0.000,20.450" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M49.000,20.450 L27.100,20.450" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M21.550,13.730 L21.550,20.450" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M27.100,13.730 L21.550,13.730" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M27.100,20.450 L27.100,13.730" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M0.000,3.160 L8.790,3.160" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M4.520,0.000 L4.520,3.160" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M8.790,0.000 L8.790,3.160" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M8.790,3.160 L20.050,3.160" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M20.050,0.000 L20.050,3.160" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M27.100,9.240 L27.100,13.730" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M27.100,9.240 L30.770,9.240" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M30.770,9.240 L32.840,11.450" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M32.840,11.450 L32.840,20.450" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M32.840,13.730 L27.100,13.730" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M32.840,16.050 L27.100,16.050" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M34.360,14.020 L34.360,20.450" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M34.360,14.020 L36.870,14.020" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M36.870,14.020 L36.870,20.450" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M33.650,0.000 L33.650,7.340" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M33.650,7.340 L36.620,7.340" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M33.650,2.480 L36.620,2.480" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M33.650,4.910 L36.620,4.910" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M36.620,0.000 L36.620,9.570" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M36.620,9.570 L43.550,9.570" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M43.550,0.000 L43.550,9.570" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M36.620,3.620 L43.550,3.620" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M38.040,6.870 L43.550,6.870" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M40.840,3.620 L40.840,6.870" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M46.170,4.690 L46.170,9.540" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M46.170,4.690 L49.000,4.690" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M46.170,7.110 L49.000,7.110" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M46.170,9.540 L49.000,9.540" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M43.550,4.690 L46.170,4.690" fill="none" stroke="#212729" stroke-width=".034"/>
+<path d="M5.120,0.000 L5.120,20.450" fill="none" stroke="#884623" stroke-width=".011" stroke-dasharray=".16 .11"/>
+<path d="M10.650,0.000 L10.650,20.450" fill="none" stroke="#884623" stroke-width=".011" stroke-dasharray=".16 .11"/>
+<path d="M16.200,0.000 L16.200,20.450" fill="none" stroke="#884623" stroke-width=".011" stroke-dasharray=".16 .11"/>
+<path d="M21.630,0.000 L21.630,20.450" fill="none" stroke="#884623" stroke-width=".011" stroke-dasharray=".16 .11"/>
+<path d="M27.220,0.000 L27.220,20.450" fill="none" stroke="#884623" stroke-width=".011" stroke-dasharray=".16 .11"/>
+<path d="M32.860,0.000 L32.860,20.450" fill="none" stroke="#884623" stroke-width=".011" stroke-dasharray=".16 .11"/>
+<path d="M38.350,0.000 L38.350,20.450" fill="none" stroke="#884623" stroke-width=".011" stroke-dasharray=".16 .11"/>
+<path d="M43.860,0.000 L43.860,20.450" fill="none" stroke="#884623" stroke-width=".011" stroke-dasharray=".16 .11"/>
+<path d="M0.000,7.000 L49.000,7.000" fill="none" stroke="#884623" stroke-width=".011" stroke-dasharray=".16 .11"/>
+<path d="M0.000,13.530 L49.000,13.530" fill="none" stroke="#884623" stroke-width=".011" stroke-dasharray=".16 .11"/>
+</g>
+</g>
+<g id="Room_labels" inkscape:groupmode="layer" inkscape:label="Room labels">
+<rect x="8.0715" y="8.319999999999999" width="2.077" height=".6" rx=".09" fill="#142422"/><text x="9.11" y="8.729999999999999" text-anchor="middle" fill="#fffefa" font-family="Helvetica,Arial,sans-serif" font-weight="500" letter-spacing=".034" font-size=".333">STUDIO</text>
+<rect x="18.62" y="2.4799999999999978" width="1.8200000000000003" height=".6" rx=".09" fill="#142422"/><text x="19.53" y="2.8899999999999975" text-anchor="middle" fill="#fffefa" font-family="Helvetica,Arial,sans-serif" font-weight="500" letter-spacing=".034" font-size=".333">MAKER</text>
+<rect x="22.833" y="11.589999999999998" width="2.334" height=".6" rx=".09" fill="#142422"/><text x="24" y="11.999999999999998" text-anchor="middle" fill="#fffefa" font-family="Helvetica,Arial,sans-serif" font-weight="500" letter-spacing=".034" font-size=".333">KITCHEN</text>
+<rect x="24.0015" y="14.919999999999998" width="2.077" height=".6" rx=".09" fill="#142422"/><text x="25.04" y="15.329999999999998" text-anchor="middle" fill="#fffefa" font-family="Helvetica,Arial,sans-serif" font-weight="500" letter-spacing=".034" font-size=".333">DINING</text>
+<rect x="29.45" y="14.349999999999998" width="1.8200000000000003" height=".6" rx=".09" fill="#142422"/><text x="30.36" y="14.759999999999998" text-anchor="middle" fill="#fffefa" font-family="Helvetica,Arial,sans-serif" font-weight="500" letter-spacing=".034" font-size=".333">SALON</text>
+<rect x="39.1915" y="3.5599999999999996" width="2.077" height=".6" rx=".09" fill="#142422"/><text x="40.23" y="3.9699999999999993" text-anchor="middle" fill="#fffefa" font-family="Helvetica,Arial,sans-serif" font-weight="500" letter-spacing=".034" font-size=".333">EVENTS</text>
+<rect x="44.3475" y="5.159999999999999" width="3.1050000000000004" height=".6" rx=".09" fill="#142422"/><text x="45.9" y="5.569999999999999" text-anchor="middle" fill="#fffefa" font-family="Helvetica,Arial,sans-serif" font-weight="500" letter-spacing=".034" font-size=".333">TEA LOUNGE</text>
+<rect x="39.349999999999994" y="11.87" width="1.8200000000000003" height=".6" rx=".09" fill="#142422"/><text x="40.26" y="12.28" text-anchor="middle" fill="#fffefa" font-family="Helvetica,Arial,sans-serif" font-weight="500" letter-spacing=".034" font-size=".333">LOBBY</text>
+<rect x="11.95" y="18.63" width="1.8200000000000003" height=".6" rx=".09" fill="#142422"/><text x="12.86" y="19.04" text-anchor="middle" fill="#fffefa" font-family="Helvetica,Arial,sans-serif" font-weight="500" letter-spacing=".034" font-size=".333">STAIR</text>
+<rect x="34.9315" y="12.019999999999998" width="2.077" height=".6" rx=".09" fill="#142422"/><text x="35.97" y="12.429999999999998" text-anchor="middle" fill="#fffefa" font-family="Helvetica,Arial,sans-serif" font-weight="500" letter-spacing=".034" font-size=".333">HUDDLE</text>
+</g>
+</svg>
